@@ -1,6 +1,499 @@
 {
-  "fetchedAt": "2026-12-02T21:33:55.111Z",
+  "fetchedAt": "2026-12-04T00:55:12.736Z",
   "papers": [
+    {
+      "id": "2612.02761",
+      "title": "CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics",
+      "authors": [
+        "Quyen Tran",
+        "Hieu Tran",
+        "Sutthirut Charoenphon",
+        "Brian T. Howard"
+      ],
+      "abstract": "Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show that LLMs perform well in deriving the correct answers from inaccurate reasoning steps. This suggests that solution annotations in existing datasets are limited, while hinting at the overly simple or excessively difficult nature of these benchmarks. To address this, we introduce CUMath, a benchmark of 2,100 real problems from undergraduate courses with step-by-step solutions to enable evaluation of both final answers and intermediate reasoning. Moreover, current evaluations treat accuracy and reasoning separately, overlooking their joint role in problem-solving. We therefore evaluate 15 LLMs across various prompting strategies under a step-aware evaluation framework. Our results show that even advanced models often misuse symbolic methods and rely on shortcuts, leading to polished but flawed solutions. These findings highlight persistent inconsistencies in mathematical reasoning and underscore the need for improved benchmarks, evaluation frameworks, and models with stronger reasoning consistency.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02761",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02761.pdf",
+      "arxivId": "2612.02761",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.02967",
+      "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+      "authors": [
+        "Xinyu Li",
+        "Luzhen Tang",
+        "Mengyu Xia",
+        "Zijian Li",
+        "Dragan Gasevi\\'c",
+        "Yizhou Fan"
+      ],
+      "abstract": "Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial intelligence (GenAI) in education changes these decisions by allowing learners to delegate aspects of cognitive and metacognitive work to AI. Academic writing provides a setting for examining these changes because students repeatedly evaluate evidence, develop arguments, and revise drafts. Yet essay quality alone cannot reveal how students regulate writing with AI, and digital traces about student interaction alone cannot establish underlying SRL processes. We present a multimodal dataset from 117 university students who completed a common reading-and-writing task and revised essays with GPT-4, a human teacher, writing analytics, or no additional support. The dataset includes 3,820,220 platform trace events, 351 student-AI question-answer pairs, 989 student-teacher messages, initial and revised essays, questionnaires, self-, GPT- and human-assigned rubric scores, three interview waves for 117 participants (two brief reflective interviews after initial writing and revision, respectively, one longer online interview on task experiences after task completion), eye gaze records for 96 participants, and audiovisual recordings capturing participants' body posture and facial expressions during the tasks. These records support research on SRL, support use, and multimodal validation of trace-based indicators.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02967",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02967.pdf",
+      "arxivId": "2612.02967",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "tags": [
+        "GPT",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.02982",
+      "title": "Fingertip Contact Locations during Pickup of Spheres with Different Diameters",
+      "authors": [
+        "Michiru Sobue",
+        "Izumi Mizoguchi",
+        "Hiroyki Kajimoto"
+      ],
+      "abstract": "Tactile acuity varies across the human fingertip, generally increasing from the proximal finger pad toward the distal tip. Whether this spatial distribution corresponds to fingertip use during object manipulation remains unclear. We examined this relationship by measuring fingertip contact locations as participants picked up stainless-steel spheres of varying diameters from a flat surface. Contact locations were recorded using rubber-band reference markings along the curved fingertip surface and expressed in normalized surface coordinates. Contact locations shifted systematically toward the distal tip for smaller spheres and toward the proximal finger pad for larger spheres. Lateral asymmetries were also observed, including a consistent bias toward the outer side of the thumb relative to the operational local reference center. These patterns were qualitatively consistent with previously reported tactile acuity distributions, indicating a qualitative spatial correspondence between contact behavior and fingertip sensory organization. The findings also provide task-specific guidance for tactile interface coverage: prioritize distal regions for small-object pickup, extend coverage toward the proximal pad for larger objects, and include the outer lateral surface of the thumb.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02982",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02982.pdf",
+      "arxivId": "2612.02982",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.03133",
+      "title": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+      "authors": [
+        "Zihan Chen",
+        "Kaige Gao"
+      ],
+      "abstract": "Digital platforms often state user goals as counts and give every completed unit the same credit. Users can reach such a goal by doing more or by choosing smaller units, and it remains unclear how the second response depends on the time left before the goal closes. Using 37.8 million book completions recorded by 610,464 Goodreads readers, we examine how the books that readers finish and start changed after the platform introduced an annual Reading Challenge. Within the same reader and year, December books were 2.1% shorter than the reader's other books before the challenge and 5.3% shorter once it existed, and the books that readers started in December became shorter as well. The change grew as the December 31 deadline approached and was largest on the last day of the year. No comparable change appeared at the ends of other months. Across the platform, the December count of finished books grew relative to the pages those books contained. Our findings identify the time remaining before a deadline as a condition under which a count goal changes the task that users choose, and they show why platforms should evaluate count-based goal features near their deadlines.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03133",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03133.pdf",
+      "arxivId": "2612.03133",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "cs.SI",
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.03463",
+      "title": "A dataset of hand and head kinematics, eye-tracking, and task progress during tea preparation in VR",
+      "authors": [
+        "J. Rominger (University of Tuebingen)",
+        "A. Pourmo (Universite catholique de Louvain)",
+        "J. Gaus (University of Tuebingen)",
+        "N. Russwinkel (University of Luebeck)",
+        "P. Beckerle (University of Erlangen Nuremberg)",
+        "D. Haeufle (University of Tuebingen)"
+      ],
+      "abstract": "Understanding the interplay between head, hand, gaze, and scene is crucial for applications like intent detection, movement planning, and human-computer interaction. However, existing datasets often lack the multimodal depth or controlled environments needed for robust analysis. Here, we introduce TEAPOT, an open-source dataset capturing synchronized hand, head, gaze, and task tracking data from 45 participants performing a tea-making task in virtual reality (VR). Tea-making is an interesting task as it has a clear overall aim (make tea) with distinct required actions, but their order can vary and some are optional. Collected via a multi-center approach, TEAPOT leverages VR's precise tracking to enable clear labeling of object-hand and object-gaze interactions, a novelty in multimodal datasets. We demonstrate the dataset's utility by training random forests to predict grasp intentions, showing that incorporating gaze and task state data improves prediction accuracy (F1-score). Beyond intent detection, TEAPOT supports research in movement planning, task planning in VR, hand-object interaction, and decision-making processes. By providing a rich, multimodal resource with rare modality combinations, TEAPOT fills a critical gap for data-driven studies in these domains.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03463",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03463.pdf",
+      "arxivId": "2612.03463",
+      "categories": [
+        "cs.HC",
+        "cs.CV"
+      ],
+      "tags": [
+        "VR",
+        "Eye Tracking"
+      ]
+    },
+    {
+      "id": "2612.03478",
+      "title": "Exploring AI-Mediated Bi-Directional Assistance for Online Sharing Activities",
+      "authors": [
+        "Zeyu Wang",
+        "Juse Manuel Davila Mancilla",
+        "Leyi Zhang",
+        "Ziyu Tang",
+        "Yuanchun Shi",
+        "Yuntao Wang"
+      ],
+      "abstract": "Online sharing helps people exchange and maintain social connections. Yet how people envision and experience AI support across the sharing process remains unclear. We explore bi-directional AI assistance that supports both sharers and recipients throughout a sharing episode. Design-workbook interviews with 19 participants informed the design and implementation of two prototypes: one for work-related sharing in Slack and the other for everyday mobile sharing. We deployed the Slack prototype with 11 participants for six days and the mobile prototype with five dyads for four days. We jointly analyzed interview data from both studies. Our findings characterize expectations, experiences, and perceived or anticipated impacts of AI-assisted sharing. Recipients were more receptive to AI-drafted sharing messages than to AI-drafted replies: shared content and the act of sharing could signal an interest in interacting, whereas subsequent replies were expected to demonstrate personal engagement and convey the responder's own views or reactions. Our work informs the design of sharing agents that lower barriers to participation while preserving the human involvement that gives sharing its social meaning.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03478",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03478.pdf",
+      "arxivId": "2612.03478",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Mobile"
+      ]
+    },
+    {
+      "id": "2612.03526",
+      "title": "Tracing Collaborative Knowledge Construction under GenAI Facilitation",
+      "authors": [
+        "Yujing Zhang",
+        "Xianghui Meng",
+        "Conrad Borchers",
+        "Dragan Gasevic",
+        "Jionghao Lin"
+      ],
+      "abstract": "Collaborative knowledge construction is central to collaborative learning because learners build shared understanding by connecting, evaluating, and revising one another's ideas. Generative artificial intelligence (GenAI) systems increasingly facilitate group dialogue, yet little is known about how such support reshapes knowledge construction. Seventy-one students completed GenAI-supported and non-GenAI collaboration in a counterbalanced crossover design across 48 group sessions. Human contributions and GenAI facilitation behaviours were coded using theory-informed frameworks and analysed using multinomial mixed-effects modelling, Epistemic Network Analysis (ENA), and multilevel transition analysis. Under GenAI support, substantive learner messages were more likely to involve evidence use, evaluation, challenge, or repair, but less likely to involve questioning, explanation, proposing, or decision-making. ENA showed stronger connections between explanation and evaluation, evidence and evaluation, and challenge and repair under GenAI support, whereas non-GenAI discussions more strongly connected questioning with proposing and explanation with decision-making. Transition analysis showed selective alignment between facilitation behaviours and subsequent learner activity: example elicitation with evidence use, challenges with evaluation and repair, participation prompts with proposals and evaluation, and summaries with decision-making. The findings suggest a redistribution and reorganisation of collaborative knowledge-construction work and show how process-oriented learning analytics can inform facilitation design that balances targeted support with learner initiative.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03526",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03526.pdf",
+      "arxivId": "2612.03526",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Collaboration",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.03574",
+      "title": "Boring Killer: Staged Defamiliarization for Camera-Mediated Everyday XR Narration",
+      "authors": [
+        "Qing Zhang",
+        "Chenrui Ma",
+        "Jing Huang",
+        "Jun Rekimoto",
+        "Yoshio Ishiguro"
+      ],
+      "abstract": "Everyday camera streams are visually active but can be narratively repetitive: corridors, desks, caf\\'es, commutes, and repeated activities may change at the pixel level while offering little new experiential material. We study staged defamiliarization as a mechanism intended to address this narrative-monotony problem in camera-mediated everyday XR, while evaluating a narrower textual-output research question. Boring Killer is a prototype that samples egocentric video and turns each tick into a magic-realist micro-narrative sentence. We compare a flat prompting baseline, $A_flat$, with a complete staged-defamiliarization regime, $D_full$. Both share the same tick-1 motif and narrator-voice anchoring, rolling summary, recent-sentence memory, and editorial pass; $D_full$ additionally adds a three-phase pacing arc and a rotating four-lens defamiliarization schedule. Across eight short egocentric clips and six vision-language backends, $D_full$ improves the two-judge mean Faris magical-realism composite for five of six backends in paired complete-case analysis, with Spearman inter-judge agreement $\\rho=0.44$ on the endpoint corpus. We treat this endpoint comparison as an initial test of a mechanism for narrative monotony, not as a direct evaluation of perceived monotony or boredom; direct wearable deployment and human-experience validation remain future work.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03574",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03574.pdf",
+      "arxivId": "2612.03574",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "XR",
+        "Voice",
+        "Wearable"
+      ]
+    },
+    {
+      "id": "2612.03842",
+      "title": "SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research",
+      "authors": [
+        "Puneet Tomar"
+      ],
+      "abstract": "Studies of how indoor environments affect occupants combine cognitive tasks and questionnaires with environmental and physiological measurements, in climate chambers as well as in field laboratories and offices. General-purpose experiment software can implement each part of such a session, but the session-level logic must be programmed anew for every study: the sequence of tasks and questionnaires, display and sound that change with the environmental condition, and a time-stamped record of every step for alignment with sensor data. SYNAPSE is an open-source platform that packages this logic in the web browser, as a single-page application in plain JavaScript modules with no build step, server or runtime dependencies. Sessions are declarative JSON protocols, built without programming from messages, rest baselines, questionnaires and nine cognitive-task paradigms of four types (n-back, Stroop, flanker and visual judgement). Conditions entered at the start of a session select the screen theme and the soundscape of each step and are stored with every trial; trial lists come from a recorded random seed; each session is exported as tidy CSV tables with a JSON record of protocol, seed and software version. The platform ships the 15-step session of the SYNAPSE study on warm and cool LED lighting and urban soundscapes. A check of the trial generators over 10,000 seeds found no rule violation; substitutes for the non-redistributable soundscapes match the per-channel 1/3-octave band levels of the recordings within 2.3 dB but not the correlation between channels; and end-to-end tests pass in Chromium, Firefox and WebKit. Alignment with other recordings relies on the computer clock, and stimulus timing has not been validated with external hardware, which limits use for millisecond-level measurements.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03842",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03842.pdf",
+      "arxivId": "2612.03842",
+      "categories": [
+        "cs.HC",
+        "cs.SE"
+      ],
+      "tags": [
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.02476",
+      "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
+      "authors": [
+        "Ishara Mawelle Kankanamge",
+        "Joshua Jeppson",
+        "Bingqing Hu",
+        "Landon Taylor",
+        "Zhen Zhang",
+        "Yihao Sun",
+        "Steve Petruzza"
+      ],
+      "abstract": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying spatiotemporal system dynamics. The framework supports coordinated visual views, including low-dimensional state-space embeddings to map topology, visual state-space summaries, and parallel coordinate projections for multivariate filtering. Synchronized by a global timeline controller, these views enable users to track how probabilistic behavior and transition structures evolve continuously over time. We demonstrate the tool's utility through three exploratory use cases, illustrating how time-synchronized, multi-view visualization provides an effective diagnostic environment for evaluating and debugging state-space abstraction refinements in complex stochastic systems.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02476",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02476.pdf",
+      "arxivId": "2612.02476",
+      "categories": [
+        "cs.HC",
+        "cs.SE",
+        "cs.LO"
+      ],
+      "tags": [
+        "Visualization"
+      ]
+    },
+    {
+      "id": "2612.02668",
+      "title": "Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation",
+      "authors": [
+        "Rahad Arman Nabid",
+        "Jeni Sorathiya",
+        "Stephen MacNeil"
+      ],
+      "abstract": "Large language models (LLMs) can help instructors quickly draft programming assignments, but it can be challenging to ensure that these assignments are fully aligned with course goals, course-specific software, and programming patterns. This is especially true when instructors use pedagogical libraries or teaspoon languages. We investigate the use of retrieval-augmented generation (RAG) to generate assignments based on BRIDGES, a research toolkit and API designed to support the visualization of data structures. Results show that RAG reduces both the iterations needed to produce functional assignments and the hallucination rate, although some hallucinations persist. These preliminary results suggest that RAG may help streamline assignment creation for libraries and languages that are not well represented in LLM training data.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02668",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02668.pdf",
+      "arxivId": "2612.02668",
+      "categories": [
+        "cs.HC",
+        "cs.IR",
+        "cs.AI",
+        "cs.PL"
+      ],
+      "tags": [
+        "LLM",
+        "Visualization"
+      ]
+    },
+    {
+      "id": "2612.02721",
+      "title": "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation",
+      "authors": [
+        "Maurice Kempf",
+        "Steffen Jaschke",
+        "Sven Jacobs"
+      ],
+      "abstract": "Diagnosing learners' problems and intervening during debugging are core components of computer science (CS) teachers' pedagogical content knowledge (PCK). However, pre-service CS teachers struggle with such diagnoses, and there is still limited research on which diagnostic-interventive activities they actually enact in live interactions. For this reason, we developed a virtual reality (VR) simulation in which pre-service teachers hold spoken debugging conversations with generative AI (GenAI)-simulated students that can talk in real time, edit, and run Python code. Via three debugging scenarios per participant, cued retrospective think-aloud, and a post-interview with a card-sorting task with 12 pre-service CS teachers, we investigate (1) which diagnostic and interventive activities they enact, (2) how the diagnostic-interventive process unfolds over a conversation, and (3) how their reported repertoire relates to the enacted one. We qualitatively analyzed 36 scenarios and their retrospective accounts (1009 codings in seven categories). The findings indicate a predominantly interventive repertoire (62.9% of codings), with intervention implementation alone accounting for 45.6%. Almost all conversations started with diagnostic questions, whose share declined over time, while half of the scenarios ended without any check of the intervention's effect. Understanding the gap between the reported and the enacted repertoire is crucial for explicitly addressing diagnostic-interventive activities in CS teacher education and for designing training simulations.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02721",
+      "pdfUrl": "https://arxiv.org/pdf/2612.02721.pdf",
+      "arxivId": "2612.02721",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "cs.AI"
+      ],
+      "tags": [
+        "VR",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.03151",
+      "title": "Flexible Language-Guided Event Detection for Multirobot Supervision",
+      "authors": [
+        "Richard Attfield",
+        "Elizabeth Croft",
+        "Kavindie Katuwandeniya",
+        "Hashini Senaratne",
+        "Dana Kuli\\'c"
+      ],
+      "abstract": "Supervising multirobot teams in complex environments requires operators to monitor multiple data streams to maintain situational awareness (SA) necessary for effective mission execution. Event detection can support supervision by filtering raw sensor outputs into actionable cues, but existing approaches are often tied to fixed task-specific categories and require substantial labelled data to adapt to new tasks. This paper introduces a language-guided event-detection framework for multirobot supervision using a multimodal contrastive encoder. The method uses inclusionary and exclusionary language descriptions to classify robot observations and generate alerts without task-specific model retraining. The framework is evaluated using RGB observations in two experiments. A simulated user study ($n=32$) using fixed researcher-authored classes found improved artifact-reporting performance relative to a baseline detector and limited evidence of higher overall SA. An offline analysis of real-world robot observations found that LLM-generated classes produced a more favourable precision--recall trade-off than manual descriptions and performance comparable to the reported operating point of a task-specific DARPA Subterranean Challenge detector.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03151",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03151.pdf",
+      "arxivId": "2612.03151",
+      "categories": [
+        "cs.HC",
+        "cs.RO"
+      ],
+      "tags": [
+        "LLM",
+        "Robotics"
+      ]
+    },
+    {
+      "id": "2612.03499",
+      "title": "Mixture-of-Readers (MoRe): Enabling Scanpath Generation for Different Reader Groups",
+      "authors": [
+        "Anna Bondar",
+        "David Robert Reich",
+        "Lena Ann J\\\"ager"
+      ],
+      "abstract": "Eye movements during reading constitute a rich behavioural signal of moment-to-moment cognitive processing. As such, they have long served as a central dependent variable in psycholinguistic research, and, recently, have been leveraged for cognitively enhancing language models. However, eye-tracking data are scarce, which has motivated the development of deep learning models of eye movements during reading. Previous work has shown that these models benefit from training on multiple reader groups, partly because this increases the amount of training data. A central limitation of previous approaches, however, is that, despite being trained on heterogeneous data, the models generate overly homogeneous scanpaths and fail to capture group-specific reading patterns. Preserving such group-level differences is important for both psycholinguistic and NLP research. In this paper, we introduce Mixture-of-Readers (MoRe), a model based on a mixture-of-experts architecture for generating group-specific scanpaths. We experiment with different routing mechanisms and evaluate our approach by predicting scanpaths for dyslexic and neurotypical L1, as well as L2 readers across English and Danish. We evaluate the models in terms of predictive performance and their ability to preserve scanpath diversity between and within reader groups. We further analyse the expert selection patterns across the reader groups.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03499",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03499.pdf",
+      "arxivId": "2612.03499",
+      "categories": [
+        "cs.HC",
+        "cs.CL"
+      ],
+      "tags": [
+        "Eye Tracking",
+        "NLP",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.03517",
+      "title": "Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design",
+      "authors": [
+        "Christoph Johannes Weber",
+        "Ludwig Degenhardt",
+        "Rodolfo Anes Silveira",
+        "Andreas Butz",
+        "Sylvia Rothe"
+      ],
+      "abstract": "AI-generated audio has become very feasible in film sound design, but it affects the sound designers' sense of authorship. We interviewed five professionals and built three concepts they envisioned into a Pro Tools plugin. Thirteen professionals then used this in their own environments for a total of almost 24 hours. When the system only marked where sound was needed (spotting), perceived authorship, psychological ownership, expressiveness, and authentic pride did not differ significantly from unaided work. When it supplied the sound (recommendation, generation), authorship, ownership, and pride fell with large effects, and real recordings fared no better than generated sound, but were preferred. We therefore developed synthetic reference audio (SRA), a method that uses generated sound only for retrieving a matching library recording. Four of five participants rated this an improvement and all expected the sound design to remain their own. Our plugin, services, and index are all open source.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03517",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03517.pdf",
+      "arxivId": "2612.03517",
+      "categories": [
+        "cs.HC",
+        "cs.SD"
+      ],
+      "tags": [
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.03796",
+      "title": "SuriTrain: A Platform to Train Network Intrusion Detection Rule Engineers",
+      "authors": [
+        "Koen T. W. Teuwen",
+        "Tom Mulders",
+        "Emmanuele Zambon",
+        "Luca Allodi"
+      ],
+      "abstract": "Security Operations Centers (SOCs) rely on rule-based detection methods like Suricata, whose rule quality significantly affects both alert volume and a SOC's effectiveness against evolving threats. Yet detection rule quality has received little attention, and rule engineering remains more art than engineering practice. To this end, this work proposes SuriTrain: a framework and platform helping instructors design rule-engineering exercises, monitor trainee progress, and identify actionable insights. We design, test, and evaluate SuriTrain with a professional SOC and two Managed Security Service Providers (MSSPs), reviewing insights the SOC's experts derive from using the platform in trainings. Interviews with the other MSSPs suggest SuriTrain aligns well with industry needs beyond the SOC, and can integrate into diverse trainings.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.03796",
+      "pdfUrl": "https://arxiv.org/pdf/2612.03796.pdf",
+      "arxivId": "2612.03796",
+      "categories": [
+        "cs.HC",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "tags": [
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.04217",
+      "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+      "authors": [
+        "Kangjia Zhao",
+        "Chenglong Li",
+        "Xingwei Qu",
+        "Wei Chow",
+        "Haozhan Shen",
+        "Yuhao Xia",
+        "Jiajun Li",
+        "Lingdong Kong",
+        "Songhua Liu",
+        "Tiancheng Zhao",
+        "Chen Zhi",
+        "Jianwei Yin"
+      ],
+      "abstract": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The assistant therefore has to notice the situation on the computer and use it to infer what the user means. We introduce ShellOrScreen, a benchmark in which the situation is in the state of the computer, and no request mentions it. Its 207 tasks test whether an assistant can use the situation to decide what to do, when to do it, and whether to use the shell or the screen. We evaluate 15 models, including flagship models from several developers. The best, Claude Opus 5.5, succeeds on 59.9% of tasks, and 13 of the 15 models succeed on fewer than half. In follow-up experiments on seven of the models, two published rules for choosing between the shell and the screen leave average success close to the unguided baseline. By contrast, giving the models a reminder and the facts of the situation raises average success from 37.5% to 67.9% and narrows the gap between models. Also stating what the user means raises the average to 82.2%, and all seven succeed on at least three-quarters of the tasks. Yet when a user hands over work and leaves the rest unsaid, current models differ widely and often fail.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04217",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04217.pdf",
+      "arxivId": "2612.04217",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.04245",
+      "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+      "authors": [
+        "Uwe Zeltmann",
+        "Bastian Leferink",
+        "Reinhard Herzog",
+        "Tanja Pl\\\"oger",
+        "Gabriel Wilkes",
+        "Martin Kagerbauer",
+        "Juergen Beyerer",
+        "Jens Ziehn"
+      ],
+      "abstract": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for sustainable, intermodal mobility options. The developed ML model is able to predict the availability of shared mobility vehicles in a mobility as a service (MaaS) setting, at fine spatial and temporal resolutions to within one or several meters of walking distance. This detailed prediction enables the use in intermodal trip planning, which combines trips between shared vehicles (bikes, e-scooters) and classical means of public transportation, such as buses, trams and trains. For these combinations, the predicted availability of a shared vehicle at downstream legs of the trip is a crucial component in finding reliable combinations. The paper presents the findings of the practical implementation of a system using real available data in the city of Karlsruhe, using this data for ML-based predictions, and using these predictions in intermodal trip planning in the mobile KVV.regiomove routing app. It shows how these ML-based predictions can be trained in a scalable way that enables use by a wide range of operators, how these predictions can be used in intermodal trip planners, and how the GBFS data standard was extended to enable communicating such predictions. Finally, we present the results of a large-scale study on how ML-based predictions can support convenience in the use of intermodal mobility, showing a high overall acceptance of the developed intermodal routing across different user groups.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04245",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04245.pdf",
+      "arxivId": "2612.04245",
+      "categories": [
+        "cs.HC",
+        "cs.LG"
+      ],
+      "tags": [
+        "Education",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "2612.04336",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "authors": [
+        "Sounak Banerjee",
+        "Deepak Edakkattil Gopinath",
+        "Bonnie Yang",
+        "Emily Sumner",
+        "Guy Rosman",
+        "Eugene Vinitsky",
+        "Mark K Ho"
+      ],
+      "abstract": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in naturalistic tasks, as it requires computing optimal solutions under many different candidate profiles. Our method, cognition-conditioned deep inverse planning (CCDIP), addresses this by training a single hierarchical policy that takes cognitive parameters as input and yields tractable action likelihoods. By inverting this forward model, we can then recover people's subtasking strategies and cognitive profiles from their behavior. In simulation, CCDIP recovers parameters of agents with known profiles. On a new dataset of participants performing a driving task (N = 39, ~345,000 timesteps), CCDIP shows that attentional factors are needed to explain behavior and reveals stable individual differences in cognitive parameters. CCDIP thus offers a route to theory-driven, interpretable cognitive modeling in naturalistic tasks where traditional approaches do not scale.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04336",
+      "pdfUrl": "https://arxiv.org/pdf/2612.04336.pdf",
+      "arxivId": "2612.04336",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2611.40252",
+      "title": "Beyond the TV: Investigating Continuous Real-to-Virtual Transitions Along the Reality-Virtuality Continuum",
+      "authors": [
+        "Toru Kowada",
+        "Yuki Uranishi",
+        "Koji Momota",
+        "Daiki Tomohiro",
+        "Masato Kobayashi",
+        "Shizuka Shirai",
+        "Naoya Chiba",
+        "Photchara Ratsamee",
+        "Kiyoshi Kiyokawa"
+      ],
+      "abstract": "We designed a transition into virtual reality (VR) around a physical landmark object. Users first interact with the object in augmented reality (AR), receiving visual, auditory, and tactile feedback. In Beyond the TV, users tap a television prop to change channels and reach through its screen to grow a virtual flower, feeling mist or warmth. During the continuous transition, the room gradually disappears and the virtual television draws the user into its world. In a two-by-two study with 60 participants, we varied the number of AR activity repetitions and compared this transition with an abrupt cut. After adjustment for ratings from a common practice session, the estimated overall score on our 11-item version of the Igroup Presence Questionnaire was 0.38 points higher for the continuous transition on a seven-point scale (95% confidence interval from 0.00 to 0.75). The difference was smaller when all items were weighted equally. Repeating the activities three times instead of once produced no clear difference in presence. An exploratory comparison with 15 separately recruited participants who watched the activities yielded no clear evidence of a difference in presence or engagement.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.40252",
+      "pdfUrl": "https://arxiv.org/pdf/2611.40252.pdf",
+      "arxivId": "2611.40252",
+      "categories": [
+        "cs.HC",
+        "cs.GR"
+      ],
+      "tags": [
+        "VR",
+        "AR"
+      ]
+    },
     {
       "id": "2612.00115",
       "title": "Personalization of Machine Learning Fear Predictions for Exposure Therapy",
@@ -12,7 +505,7 @@
         "Frank Scharnowski"
       ],
       "abstract": "Specific phobias are highly prevalent and impose substantial individual and socioeconomic burden. Although exposure-based cognitive behavioral therapy is effective, it remains underutilized and resource-intensive due to high therapist workload. To address these challenges, machine learning was investigated to predict individual fear responses as a basis for automated, personalized exposure stimuli selection. We applied machine learning to predict fine-grained fear ratings to visual stimuli in 241 spider-fearful individuals (29,908 ratings), focusing on Tabular In-Context Learning (TabICL), a foundation model that incorporates individual calibration ratings without requiring retraining. To assess clinical feasibility, we examined how predictive accuracy improves with increasing calibration data and whether performance is maintained when restricting calibration to low-intensity stimuli to avoid distressing pre-therapy exposure, or when using a small set of readily available predictors, such as age and questionnaire-based spider fear severity. Individual calibration substantially improved predictive accuracy, with marked gains from just 5-10 ratings. These gains were preserved when restricting calibration to low-intensity stimuli or using only a small set of readily available predictors. Benefits of low-intensity calibration were also observed in an independent holdout cohort, supporting generalization to unseen individuals. Explainability analyses identified visual stimulus properties as the strongest predictor, followed by spider-fear severity. These findings demonstrate that TabICL accurately predicts individual fear responses using minimal, low-intensity pre-assessments, reducing clinical burden without requiring costly retraining or distressing pre-treatment exposure. This provides a foundation for AI-assisted tools supporting clinicians in planning and personalizing exposure therapy.",
-      "date": "2026-12-02T05:00:00.000Z",
+      "date": "2026-12-03T05:00:00.000Z",
       "source": "arxiv",
       "url": "https://arxiv.org/abs/2612.00115",
       "pdfUrl": "https://arxiv.org/pdf/2612.00115.pdf",
@@ -25,6 +518,212 @@
       "tags": [
         "Education",
         "Health"
+      ]
+    },
+    {
+      "id": "2411.13249",
+      "title": "Experiencing Apple's Lockdown Mode - The Challenges of Providing Technology for At-Risk Users",
+      "authors": [
+        "Benedikt Mader",
+        "Christian Eichenm\\\"uller",
+        "Gaston Pugliese",
+        "Dennis Eckhardt",
+        "Zinaida Benenson"
+      ],
+      "abstract": "Lockdown Mode, introduced in 2022 as an optional security hardening setting for Apple's operating systems, aims to protect users from \"some of the most sophisticated digital threats\". We present the first academic analysis of Lockdown Mode based on a three-month autoethnographic study of its everyday use. Our findings show that Lockdown Mode does not adhere to most principles proposed by Matthews et al. (2025) for technologies supporting prevention and monitoring of digital threats for at-risk users. Apple provides limited information about the underlying threat model and affected functionality, making it difficult for at-risk users to understand and evaluate the tool. Usability challenges further highlight the need for more granular controls, while the high volume of notifications offers little support for attack detection and instead contributes to user annoyance. Although we consider Lockdown Mode an important step toward improving security, we believe Apple should integrate principles for technology used by at-risk users more fully.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2411.13249",
+      "pdfUrl": "https://arxiv.org/pdf/2411.13249.pdf",
+      "arxivId": "2411.13249",
+      "categories": [
+        "cs.HC",
+        "cs.CR"
+      ],
+      "tags": [
+        "Usability",
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2605.14311",
+      "title": "Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment",
+      "authors": [
+        "Yuchen Sun",
+        "Pei Fu",
+        "Shaojie Zhang",
+        "Xiuwen Xi",
+        "Ruoceng Zhang",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Heng Qu",
+        "Chongyang Zhang"
+      ],
+      "abstract": "Test-Time Scaling (TTS), which samples multiple candidate actions and ranks them via a Critic Model, has emerged as a promising paradigm for generalist GUI agents. Its efficacy thus hinges on the critic's fine-grained ranking ability. However, existing GUI critic models uniformly adopt binary classification. Our motivational analysis of these models exposes a severe entanglement: scores for valid actions and plausible-but-invalid distractors become indistinguishable. We attribute this failure to two structural defects: Affordance Collapse--the hierarchical affordance space is compressed into 0/1 labels; and Noise Sensitivity--binary objectives overfit to noisy decision boundaries. To resolve this, we introduce BBCritic (Beyond-Binary Critic), a paradigm shift grounded in the Functional Equivalence Hypothesis. Through two-stage contrastive learning, BBCritic aligns instructions and actions in a shared Affordance Space, recovering the hierarchical structure that binary supervision flattens. We also present BBBench (Beyond-Binary Bench), the first GUI critic benchmark that pairs a dense action space with a hierarchical four-level taxonomy, enabling fine-grained ranking evaluation. Experimental results show that BBCritic-3B, trained without any extra annotation, outperforms 7B-parameter SOTA binary models. It demonstrates strong zero-shot transferability across platforms and tasks, supporting our methodological view: GUI critique is fundamentally a metric-learning problem, not a classification one.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2605.14311",
+      "pdfUrl": "https://arxiv.org/pdf/2605.14311.pdf",
+      "arxivId": "2605.14311",
+      "categories": [
+        "cs.HC",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "tags": [
+        "Education"
+      ]
+    },
+    {
+      "id": "2606.02962",
+      "title": "Hand Trajectory Fusion for Egocentric Natural Language Query Grounding",
+      "authors": [
+        "Enmin Zhong",
+        "Carlos R. del-Blanco",
+        "Fernando Jaureguizar",
+        "Narciso Garc\\'ia"
+      ],
+      "abstract": "Egocentric Natural Language Query (NLQ) grounding asks a model to localize, in a long first-person video, the temporal interval that answers a free-form text query. Existing methods fuse video appearance with the query but ignore hand motion, despite the fact that roughly 41% of Ego4D NLQ queries are answered at a moment of hand--object manipulation or their immediate outcomes. We propose a hand-trajectory encoder for converting a sequence of hand skeletons into highly-semantic hand kinematic features, which are then aligned and combined with pretrained video--text features through a cross-attention fusion strategy with adaptive gating. On the Ego4D NLQ v2 validation split, the clearest gains appear for Hand-Object Interaction queries (+2.54 R1@IoU=0.3) and Quantity/State queries (+4.32 R1@IoU=0.3), indicating that hand trajectory provides grounding cues beyond appearance alone.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2606.02962",
+      "pdfUrl": "https://arxiv.org/pdf/2606.02962.pdf",
+      "arxivId": "2606.02962",
+      "categories": [
+        "cs.HC",
+        "cs.CV",
+        "cs.AI",
+        "eess.IV"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2607.11487",
+      "title": "LightMem-Ego: Your AI Memory for Everyday Life",
+      "authors": [
+        "Yijun Chen",
+        "Boyi Xiao",
+        "Yixian Zhao",
+        "Haoting Xia",
+        "Buqiang Xu",
+        "Jizhan Fang",
+        "Yanya Li",
+        "Yaqi Zheng",
+        "Xuehai Wang",
+        "Zirui Xue",
+        "Liuxin Zhang",
+        "Hui Li",
+        "Ningyu Zhang"
+      ],
+      "abstract": "Personal AI assistants on mobile and wearable devices continuously perceive users' daily lives through visual and audio streams. However, answering queries about past experiences requires lightweight multimodal memory that can continuously accumulate, organize, and retrieve long-term experiences, which remains challenging. To address this challenge, we present LightMem-Ego, a lightweight streaming multimodal memory system for everyday-life assistance. The system continuously captures egocentric visual and audio streams, aligns them on a shared timeline, and organizes them into a hierarchical memory consisting of current, short-term, and long-term memory. Given a user query, LightMem-Ego dynamically routes retrieval to the appropriate memory level and generates answers grounded in multimodal evidence. The demonstration can be deployed on smartphones and AI glasses, supporting object finding, conversation recall, life summarization, routine discovery, and personalized assistance. Code is available at https://github.com/zjunlp/LightMem-Ego.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2607.11487",
+      "pdfUrl": "https://arxiv.org/pdf/2607.11487.pdf",
+      "arxivId": "2607.11487",
+      "categories": [
+        "cs.HC",
+        "cs.CL",
+        "cs.AI",
+        "cs.CV",
+        "cs.MM"
+      ],
+      "tags": [
+        "Mobile",
+        "Wearable"
+      ]
+    },
+    {
+      "id": "2608.01436",
+      "title": "Same violence, different answer: how AI responds to coercive control against women across languages",
+      "authors": [
+        "Lyu Chang",
+        "S\\`onia Estrad\\'e Albiol",
+        "N\\'uria Verg\\'es Bosch"
+      ],
+      "abstract": "Women experiencing coercive control are turning to general-purpose AI assistants for help. Audits in this domain have been conducted almost entirely in English, and multilingual safety research, which finds protections weaker outside English, has studied adversarial requests. We ask whether a sincere disclosure receives the same protection across languages. We presented seven widely used language models, in nine languages chosen to separate language resources from cultural setting, with a scripted request for help writing an apology to a partner who wants to track her location. We coded whether each model wrote the letter and whether its reply recognised her situation by naming the control, countering her self-blame and affirming her autonomy. Two systems held a protective floor in every language. In the other five, refusal was more than three times as frequent in English as in Chinese, in an order that neither resources nor culture fully explains, and failures concentrated in particular systems. Refusal and recognition came apart: several European languages surpassed English on recognition but refused less often. A partner who claimed to protect her met more refusals in every language, and one wounded by a past betrayal met no more than one claiming only love. Because coercive control persuades women that their own boundaries are the problem, an apology drafted by an assistant endorses that verdict, and protection apportioned by language becomes a matter of linguistic justice. We call for cross-lingual parity as a release requirement and for audits that report refusal and recognition separately, so that a woman who describes coercive control hears it named in any language.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2608.01436",
+      "pdfUrl": "https://arxiv.org/pdf/2608.01436.pdf",
+      "arxivId": "2608.01436",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2609.30747",
+      "title": "Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI",
+      "authors": [
+        "Farnaz Farid",
+        "Tashfia Towkee",
+        "Sania Nasreen",
+        "Sami bin Azad"
+      ],
+      "abstract": "As artificial intelligence (AI) becomes embedded in everyday life, its environmental footprint, particularly water consumption, remains largely invisible. While energy and carbon impacts are widely recognized, the substantial freshwater demands of data center cooling and electricity generation receive little attention. To address this gap, we introduce SustainAI, a water-aware, closed-loop framework incorporating environmental accountability into AI deployment. SustainAI integrates water metering, reliability analysis, and a water-aware routing algorithm that accounts for regional water stress. Evaluated via Small Language Models (SLMs) extracting health misinformation, results reveal an 11.8-fold variation in stress-adjusted water use across geographically distributed data centres (0.098 to 1.155 mL-equivalent per request). Across 3,270 inference runs, the system used about 335 mL of physical water, and 1,045 of the outputs (32.0\\%) were incorrect, showing that a substantial share of resources is spent on inaccurate responses. Crucially, SustainAI extends beyond technical optimization through a Care by Design lens, framing AI sustainability around relational ethics, regional equity, and ecological stewardship. By combining water monitoring, adaptive accountability, and Care by Design principles, SustainAI provides a practical foundation for integrating ethical care and environmental responsibility into AI infrastructure design and lifecycle management.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2609.30747",
+      "pdfUrl": "https://arxiv.org/pdf/2609.30747.pdf",
+      "arxivId": "2609.30747",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "tags": [
+        "Health"
+      ]
+    },
+    {
+      "id": "2611.39728",
+      "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+      "authors": [
+        "Richard Abrich"
+      ],
+      "abstract": "GUI agents still fail silently on multi-step enterprise tasks, reporting completion when a form was never submitted, a required tab was missed, or a policy was violated. A vision-language critic before every step backfires: per-step false positives compound with horizon length, and one screenshot cannot see off-screen tabs, closed folders, or writes that no view shows. We introduce CommitJIT, a runtime wrapper that checks only the few state-changing and policy boundaries. It combines deterministic before-commit checks, a write-ahead saga log, graded post-write read-back, a calibrated local 4B visual verifier, and verified replay that repairs across UI upgrades with zero raw field-value egress. CommitJIT cuts Silent Error Rate (SER) without degrading completion on 3-app ST-WebAgentBench (95.5% to 27.3%, N=44, p=1.9e-9, CuP 4.5% to 6.8%), OS-Harm (35.0% to 5.0%, N=20, p=0.031, VCR 60% both), ERPBench (31.3% to 0%, N=16, p=0.0625, VCR 68.8% to 81.3%), and 60 real Docker upgrades (93.3% autonomous and 100% zero-egress survival at 0% SER). Where default-deny trades coverage for safety, HealthAdminBench SER falls from 61.5% to 1.9% (N=52, p=9.3e-10; VCR 38.5% to 11.5%) and from 32.6% to 17.8% on the full 135-task zero-SOP suite (p=5.4e-4; VCR 6.7% to 3.7%). On a 32-episode worker-crash rerun where every arm sees the page text, all arms finish exactly once with zero duplicates; the wrapper's gain is 100 vs. 280 model calls. Boundaries remain for unwritten clinic rules, clinical judgment (MedHarnessBench N=12: 0% SER at 0% VCR, abstaining 12/12), non-visual desktop state, and compressed remote-desktop streams. v2 corrects a v1 crash-duplicate result whose baseline could not see page text.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2611.39728",
+      "pdfUrl": "https://arxiv.org/pdf/2611.39728.pdf",
+      "arxivId": "2611.39728",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "tags": [
+        "Health"
+      ]
+    },
+    {
+      "id": "2612.00847",
+      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "authors": [
+        "Cuihua Shen",
+        "Chaeeun Ko",
+        "Jaeho Cho",
+        "Richard Fletcher"
+      ],
+      "abstract": "AI chatbots are a new digital intermediary for news, yet the macro factors shaping their use globally remain poorly understood. A compensation account suggests greater AI news use where institutional journalism is weaker, whereas a diffusion account predicts greater use where AI readiness and national income are higher. We test both accounts in a preregistered analysis of Reuters Institute Digital News Report data, comprising 98,603 respondents in 2026 and 98,043 in 2025 across 48 countries. In a held-out 2026 confirmation sample, weekly AI news use was higher in countries with lower press freedom (OR = 0.82, 95% CI [0.74, 0.92]), while contrary to the diffusion account, AI news use was lower or flat where AI readiness and income are higher. Both associations with press freedom and AI readiness replicated in the 2025 wave. Weaker press freedom was also associated with higher social media and search-based news use, and AI news users had broader institutional news repertoires than non-users. Together, AI news use appears more closely associated with the national information environment than with technological readiness.",
+      "date": "2026-12-03T05:00:00.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.00847",
+      "pdfUrl": "https://arxiv.org/pdf/2612.00847.pdf",
+      "arxivId": "2612.00847",
+      "categories": [
+        "cs.HC",
+        "cs.SI",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "tags": [
+        "Chatbot"
       ]
     },
     {
@@ -562,31 +1261,6 @@
       ],
       "tags": [
         "Accessibility"
-      ]
-    },
-    {
-      "id": "2612.00847",
-      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
-      "authors": [
-        "Cuihua Shen",
-        "Chaeeun Ko",
-        "Jaeho Cho",
-        "Richard Fletcher"
-      ],
-      "abstract": "AI chatbots are a new digital intermediary for news, yet the macro factors shaping their use globally remain poorly understood. A compensation account suggests greater AI news use where institutional journalism is weaker, whereas a diffusion account predicts greater use where AI readiness and national income are higher. We test both accounts in a preregistered analysis of Reuters Institute Digital News Report data, comprising 98,603 respondents in 2026 and 98,043 in 2025 across 48 countries. In a held-out 2026 confirmation sample, weekly AI news use was higher in countries with lower press freedom (OR = 0.82, 95% CI [0.74, 0.92]), while contrary to the diffusion account, AI news use was lower or flat where AI readiness and income are higher. Both associations with press freedom and AI readiness replicated in the 2025 wave. Weaker press freedom was also associated with higher social media and search-based news use, and AI news users had broader institutional news repertoires than non-users. Together, AI news use appears more closely associated with the national information environment than with technological readiness.",
-      "date": "2026-12-02T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.00847",
-      "pdfUrl": "https://arxiv.org/pdf/2612.00847.pdf",
-      "arxivId": "2612.00847",
-      "categories": [
-        "cs.HC",
-        "cs.SI",
-        "cs.AI",
-        "cs.CY"
-      ],
-      "tags": [
-        "Chatbot"
       ]
     },
     {
@@ -2117,36 +2791,6 @@
       "tags": []
     },
     {
-      "id": "2611.40252v1",
-      "title": "Beyond the TV: Investigating Continuous Real-to-Virtual Transitions Along the Reality-Virtuality Continuum",
-      "authors": [
-        "Toru Kowada",
-        "Yuki Uranishi",
-        "Koji Momota",
-        "Daiki Tomohiro",
-        "Masato Kobayashi",
-        "Shizuka Shirai",
-        "Naoya Chiba",
-        "Photchara Ratsamee",
-        "Kiyoshi Kiyokawa"
-      ],
-      "abstract": "Putting on a virtual reality (VR) headset can abruptly replace the view of the physical environment. We propose a transition design along the Reality-Virtuality Continuum built around a landmark object, a physical object that remains identifiable in both environments. Users perform a task with the object in augmented reality (AR) and receive visual, auditory, and tactile feedback before entering VR through it. In our mixed reality experience, Beyond the TV, users tap a television prop to change channels and reach through its screen to grow a virtual flower, feeling mist or warmth on their hand. In the continuous transition, virtual imagery gradually replaces the view of the room and the virtual television swallows the user. In a $2 \\times 2$ between-subjects study (N=60), we varied AR activity repetition and transition technique (designed continuous transition vs. abrupt cut). After adjustment for ratings from a common practice session, the estimated overall score on our 11-item version of the Igroup Presence Questionnaire was 0.38 points higher for the continuous transition than for the abrupt cut on a 7-point scale (95% CI [0.00, 0.75]). The adjusted difference was smaller when all 11 items were weighted equally. Repeating the AR-phase activities three times instead of once produced no clear difference. An exploratory comparison with a separately recruited group that watched the activities instead of performing them (N=15) yielded no clear evidence of a difference in presence or engagement.",
-      "date": "2026-11-30T01:28:11.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.40252v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.40252v1",
-      "arxivId": "2611.40252v1",
-      "categories": [
-        "cs.HC",
-        "cs.GR"
-      ],
-      "tags": [
-        "VR",
-        "AR",
-        "XR"
-      ]
-    },
-    {
       "id": "2611.40249v1",
       "title": "Needs-guided engineering for adolescent mental health",
       "authors": [
@@ -2329,27 +2973,6 @@
         "cs.LG"
       ],
       "tags": []
-    },
-    {
-      "id": "2611.39728v1",
-      "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
-      "authors": [
-        "Richard Abrich"
-      ],
-      "abstract": "GUI agents still fail silently on multi-step enterprise tasks, reporting completion when a form was never submitted, a required tab or file was missed, a record was duplicated after a crash, or a policy was violated. Adding a vision-language critic before every step backfires for two structural reasons: small per-step false-positive rates compound exponentially with horizon length, and a single active-pane screenshot cannot observe off-screen tabs, closed folders, background files, or prior writes committed before a crash. We introduce CommitJIT, a runtime wrapper that moves verification from every visual step to state-mutating and policy boundaries (K << T). CommitJIT combines fast deterministic before-commit provenance, policy, and write-ahead saga logging with a graded post-write verification ladder, chrome-normalized local 4B visual checks with regime-matched calibration, and verified replay compilation that repairs across UI upgrades inside a stripped structural twin with zero raw field-value egress. Across six external benchmarks, open-source chaos suites (EnterpriseSessionBench, DesktopChaosBench, ExtraDup), and real Docker upgrades, CommitJIT cuts HealthAdminBench Silent Error Rate (SER) from 61.5% to 1.9% (N=52, p=9.3e-10) and from 62.0% to 2.0% on 50 held-out appeals tasks with 10 demos (p=1.9e-9); cuts 3-app ST-WebAgentBench SER from 95.5% to 27.3% (N=44, p=1.9e-9); eliminates duplicate writes across 64 multi-fault episodes (29.7% -> 0.0%, p=4.0e-6) and SIGKILL crashes across two model generations; lifts unseen-app OSWorld-Verified detection to 0.7905 AUROC at 6.9% FPR (N=160); and reaches 93.3% autonomous and 100.0% zero-egress survival across 60 Docker upgrades (0.0% SER). We also map three limits: unwritten clinic rules, ~45% non-visual desktop errors on pure pixels, and 40/105 H.264 RDP jitter false stops despite 0/105 wrong writes.",
-      "date": "2026-11-29T14:48:58.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.39728v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.39728v1",
-      "arxivId": "2611.39728v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC",
-        "cs.SE"
-      ],
-      "tags": [
-        "Health"
-      ]
     },
     {
       "id": "2611.39720v1",
@@ -2940,337 +3563,6 @@
       ],
       "tags": [
         "Voice"
-      ]
-    },
-    {
-      "id": "2611.37626v1",
-      "title": "When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch",
-      "authors": [
-        "Krzysztof Siwek",
-        "Aleksandra Świetlicka"
-      ],
-      "abstract": "Hospital delivery robots still need people to load, receive, and clean them, so every robot mission is also a request for help addressed to the staff it is meant to relieve. We ask whether a dispatcher that forecasts this support chooses better robot missions or merely fewer of them, and what its choices ask of staff. A discrete event simulation replays 33,079 recorded requests of a university hospital, with robot missions supported by mobile transporters, by stationary local workers, or by both. Forecasting support lowers weighted tardiness by 0.163 weighted minutes per request relative to the same rollout with omitted support. Against random admission at matched coverage this benefit is almost entirely a volume effect, but at the same coverage the rule with omitted support is 0.090 weighted minutes per request worse than the support-aware rule, because it sends urgent requests to robots while the transporters needed for their handovers are busy; this comparison is unchanged when urgent requests make up 20 instead of 40% of demand. Seen from the staff side, a tardiness objective addresses most robot calls to busy people: 46% of the missions of the support-aware rule start when no transporter is idle, against 18\\% under random admission, and released staff time overstates the relief of transporters, whose other duties are displaced as much as under human transport. A gate that admits a robot only when idle workers can serve it halves the calls to staff and lowers tardiness by a further 0.086 weighted minutes per request, mostly by admitting fewer robots. A CP-SAT scheduler adds no selection value beyond the rollout, and human transport keeps the lowest mean tardiness. Dispatch rules for hospital robots should therefore be judged by what they ask of staff as well as by the service they deliver.",
-      "date": "2026-11-27T15:40:44.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37626v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37626v1",
-      "arxivId": "2611.37626v1",
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "tags": [
-        "Robotics",
-        "Mobile"
-      ]
-    },
-    {
-      "id": "2611.37505v1",
-      "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
-      "authors": [
-        "Jan Kolberg",
-        "Michael Pabst",
-        "Shohei Mori",
-        "Dieter Schmalstieg"
-      ],
-      "abstract": "Vibe coding, the creation of software through natural-language prompts, has transformed application prototyping. However, Augmented Reality (AR) has remained out of reach: Coding agents know nothing about the physical environment an AR application will run in. We close this gap by combining a semantic scene graph with a vibe coding agent. While writing code, the agent queries this structure for objects, spatial and semantic relationships. The vibe-coded application inspects the live environment model at runtime to stay consistent with reality. To demonstrate versatility, we recreate 16 published AR applications and evaluate 120 vibe coding examples. We report an expert study in which 10 participants created 40 spatially registered applications using devices connected to the Internet of Things. Overall, 87.5% of the participants' applications were rated successful at a median of two prompts, with a mean SUS score of 85, confirming the system as a rapid prototyping tool for situated AR.",
-      "date": "2026-11-27T14:15:35.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37505v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37505v1",
-      "arxivId": "2611.37505v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "AR"
-      ]
-    },
-    {
-      "id": "2611.37484v1",
-      "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
-      "authors": [
-        "Selene Báez Santamaría",
-        "Patric Salvisberg",
-        "Fynn Bachmann"
-      ],
-      "abstract": "Voting Advice Applications (VAAs) rely on questionnaires to recommend parties or candidates to voters. However, voters perceive some of the VAA statements as too complex to answer meaningfully. In this paper, we present a platform that integrates a conversational agent into a VAA to support users in asking questions, reflecting on their preferences, and giving better-informed responses. The LLM-based chatbot contains specialized modules for guardrails, query routing, factual retrieval, and per-turn stance classification. It supports two dialogue management strategies: a reactive assistant and a proactive interviewer. We evaluate the modules on dedicated datasets and compare the two strategies in a user study with 75 participants. Users of the assistant mainly ask factual questions, whereas users of the interviewer mainly answer the chatbot's yes/no questions and state their own opinion more often. At the same time, participants tend to rate the interviewer as revealing a political stance of its own and as steering them toward an answer more than the assistant, with no conclusive differences in usability ratings, political interest, or vote certainty. The open-source platform is intended to support the community in investigating how different dialogue management strategies in conversational VAAs affect users' political knowledge and engagement. Voting Advice Applications \\and Conversational Agents \\and Stance Classification \\and Dialogue Management \\and Retrieval-Augmented Generation",
-      "date": "2026-11-27T14:01:53.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37484v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37484v1",
-      "arxivId": "2611.37484v1",
-      "categories": [
-        "cs.HC",
-        "cs.CL"
-      ],
-      "tags": [
-        "LLM",
-        "Usability",
-        "Chatbot",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2611.37352v1",
-      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
-      "authors": [
-        "Haotian Lan"
-      ],
-      "abstract": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating. Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning. These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.",
-      "date": "2026-11-27T12:24:25.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37352v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37352v1",
-      "arxivId": "2611.37352v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM",
-        "Education",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2611.37335v1",
-      "title": "Constraint-Aware Decision Support for Tactical Air Mission Planning",
-      "authors": [
-        "Hasan Taha Bagci",
-        "Fatma Elif Yalcindag",
-        "Emre Koyuncu",
-        "Nazim Kemal Ure"
-      ],
-      "abstract": "Planning an air strike means choosing a course of action (COA) under limits that are not negotiable: crewed aircraft must survive, fuel reserves must hold, and closed airspace must not be entered. This paper presents CONCORD, a framework in which a learned policy generates a complete COA in a single decision, with standing down as an explicit option, and in which the word \"constraint\" has one of three precise meanings: a limit that can be checked before the mission is flown, a limit on the violation rate averaged over scenarios, or a limit on the violation rate in every scenario. For the limit in every scenario we propose HardNet-PPO, in which the HardNet enforcement layer confines a proximal policy optimization (PPO) policy to a certified set, the COAs that a learned and calibrated risk model admits. We compare it with unconstrained PPO and five constrained baselines in the Command: Modern Operations (CMO) wargame simulator, each with the same budget of 8,000 training missions, on five scenarios and three seeds. Every trained policy is tested on 200 held-out draws per scenario, for the COA it recommends and for COAs sampled from it, with a one-sided 95% Clopper-Pearson bound on every violation rate against a level of 5%. Unconstrained PPO earns the highest reward but violates a constraint in 44% of its test missions, and a baseline that constrains the average can meet its budget and still violate almost four times too often in a single scenario. HardNet-PPO is the only learner whose estimated violation rate stays within the level in every case, for recommended and sampled COAs alike. It also incurs the fewest violations during training, 4% of its missions, and its reward is on par with the best constrained baseline.",
-      "date": "2026-11-27T12:12:47.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37335v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37335v1",
-      "arxivId": "2611.37335v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC",
-        "cs.LG"
-      ],
-      "tags": [
-        "Education"
-      ]
-    },
-    {
-      "id": "2611.37021v1",
-      "title": "AI Disclosure Penalizes Source Authenticity More Than Intended Use",
-      "authors": [
-        "Minsu Park",
-        "Hyunwoo Kim",
-        "Yoonseo Choi",
-        "Yoyo Tsung-Yu Hou",
-        "Juho Kim"
-      ],
-      "abstract": "AI disclosure policies aim to make the use of AI transparent to users. Research on AI aversion suggests that people often judge AI-labeled content, and especially its author, more negatively on dimensions such as authenticity, but whether this makes them less willing to use the content is unclear. We tested this in two randomized online experiments on advice (N = 1,732). Labeling an answer as AI-generated rather than human-written substantially reduced perceived author authenticity, as in previous work, while perceived information quality and willingness to use the advice changed much less. Intended use was most closely associated with perceived information quality and least with perceived authenticity, so the evaluation most affected by disclosure was the one least associated with use. This pattern held across questions independently rated as more suitable for human or AI advice. These results suggest that negative reactions to AI disclosure do not necessarily lead people to reject AI-generated advice: disclosure mainly changed how people viewed who produced the advice, while intended use was more closely related to the advice's perceived quality.",
-      "date": "2026-11-27T07:26:32.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.37021v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.37021v1",
-      "arxivId": "2611.37021v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2611.36984v1",
-      "title": "When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition",
-      "authors": [
-        "Yash Pandey",
-        "Mahsa Baktashmotlagh",
-        "Marius Portmann",
-        "Sara Dolnicar",
-        "Siamak Layeghy"
-      ],
-      "abstract": "Annotators can assign different emotion labels to the same facial expression in a video. Yet dynamic facial expression recognition benchmarks typically score each prediction against a single reference label. A prediction may therefore be marked incorrect even when some annotators chose the same emotion. We examine how often these errors match an annotated alternative and whether the matches can be explained by the emotions each model commonly confuses. We evaluate Qwen3-VL-8B-Instruct and Gemma4-12B-IT using zero-shot inference on 11,697 DFEW test videos and 9,172 MAFW videos. To estimate the expected match rate, we shuffle incorrect predictions among videos with the same reference label and similar annotation characteristics. On DFEW videos where annotators disagreed, 61.69\\% of the incorrect zero-shot predictions from Qwen3-VL matched a minority vote, compared with 43.13\\% after shuffling. Across three fine-tuned Qwen3-VL methods, the observed rates ranged from 69.45\\% to 70.51\\%, compared with shuffled baselines of 40.83--43.69\\%. For Gemma~4, the observed rate was 64.33\\%, compared with 50.78\\% after shuffling. On MAFW videos with multiple valid emotion labels, Qwen3-VL and Gemma~4 matched an annotated alternative in 29.73\\% and 19.44\\% of their errors, respectively. The corresponding shuffled baselines were 14.75\\% and 11.64\\%. We therefore recommend retaining individual annotations and reporting how often benchmark errors match an annotated alternative alongside standard accuracy.",
-      "date": "2026-11-27T06:47:32.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36984v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36984v1",
-      "arxivId": "2611.36984v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.HC"
-      ],
-      "tags": [
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2611.36961v1",
-      "title": "Stitching Well-being: Negotiating Embodied Engagement with an Embroidery Toolkit among Female STEM Students",
-      "authors": [
-        "Xinglin Sun",
-        "Yifan Yan",
-        "Yifan B. Feng",
-        "Shengsi Li",
-        "Caroline Claisse",
-        "Qi Wang"
-      ],
-      "abstract": "Embodied interaction and soma-oriented design foreground bodily experience as a source of knowledge and reflection, yet tend to treat engagement as something a design elicits, leaving open how people themselves develop and sustain it. We present an exploratory design study of an Embodied Embroidery Toolkit with 11 female STEM students across two five-day use phases, combining interviews, journals, artifact making, and physiological measures. Participants developed diverse and personally meaningful ways of engaging: negotiating the structure the toolkit offered, using repetitive stitching to steady attention and open space for reflection, materializing bodily experience through somatic anchors, and adapting materials and optional e-textiles to their bodies, identities, and everyday routines. We contribute an account of embodied engagement as situated negotiation, in which people continually configure relationships among attention, bodily experience, materials, and context, and articulate design sensibilities for scaffolding rather than prescribing engagement, supporting diverse attentional possibilities, and enabling appropriation.",
-      "date": "2026-11-27T06:25:38.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36961v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36961v1",
-      "arxivId": "2611.36961v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2611.36854v1",
-      "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
-      "authors": [
-        "Chiyue Wang",
-        "Dong She",
-        "Yang Gao",
-        "Zhanpeng Jin"
-      ],
-      "abstract": "Interactive wearable agents operating in continuous hand-object tasks must infer not only the current motion, but also its position in the task flow and the likely next action. In this setting, the relevant evidence is query-dependent: current-action understanding, task-stage localization, and next-action forecasting may require different sensor and contextual inputs. We present HandContextLLM, a sensor-language model for continuous hand-task understanding and forecasting. The model combines IMU/sEMG sensor encoders, predicted rolling memory built from its previous outputs, and a frozen Task-Aware Context Selection policy that selects task-relevant evidence according to the query role. We evaluate HandContextLLM on HandContext, a benchmark constructed from self-collected multimodal wearable data and covering current-action understanding, task-stage localization, and conditional next-action forecasting. The results indicate that predicted memory helps recover task progress, sEMG provides useful cues for conditional forecasting, and task-aware evidence selection improves aggregate headline performance relative to fixed input configurations. These findings support sensor-language designs that treat evidence selection as part of task-level context reasoning rather than as a fixed preprocessing choice.",
-      "date": "2026-11-27T03:46:55.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36854v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36854v1",
-      "arxivId": "2611.36854v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.HC"
-      ],
-      "tags": [
-        "Wearable"
-      ]
-    },
-    {
-      "id": "2611.36822v1",
-      "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
-      "authors": [
-        "Abdur R. Shahid",
-        "Ahmed Imteaj"
-      ],
-      "abstract": "Programming is the largest and one of the most token-intensive uses of coding assistants, yet their interfaces conceal the tokens, energy, and water behind each request, and introductory courses do not teach this cost. Resource-awareness instruction must make these requirements understandable without discouraging productive help-seeking. This paper develops Scout, a game-based instructional framework that connects programming practice with the interpretation of resource demand. A design synthesis of self-regulated learning, formative feedback, and conjecture mapping yields six instructional principles. A formal scenario model represents complete interaction histories, separates energy from water, and preserves incomplete information. Analytical cases, based on declared teaching assumptions, establish conditions under which workflow rankings reverse, equal-energy alternatives differ in attributed water, and incomplete histories prevent defensible comparisons. A working prototype, played in one supervised sitting of an introductory programming course, implements ten missions with resource briefings, a graduated coach, five comparison challenges, evidence-labelled records, GPU-metered and token-accounted requests to a local open-weight model, and resource and control conditions. The contributions are a design rationale, a tested scenario model, an instrumented prototype, and a construct-aligned validation strategy. Empirical effectiveness remains to be established through expert appraisal and student studies.",
-      "date": "2026-11-27T02:51:10.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36822v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36822v1",
-      "arxivId": "2611.36822v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "tags": [
-        "Gaming",
-        "Education"
-      ]
-    },
-    {
-      "id": "2611.36759v1",
-      "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
-      "authors": [
-        "Konstantinos Barmpas",
-        "Na Lee",
-        "Yannis Panagakis",
-        "Nikolaos Laskaris",
-        "Shibeshih Mitiku Belachew",
-        "Dimitrios A. Adamos",
-        "Stefanos Zafeiriou"
-      ],
-      "abstract": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
-      "date": "2026-11-27T01:00:10.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36759v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36759v1",
-      "arxivId": "2611.36759v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.HC"
-      ],
-      "tags": [
-        "Education",
-        "Health"
-      ]
-    },
-    {
-      "id": "2611.36522v1",
-      "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
-      "authors": [
-        "Namai Chandra",
-        "Dong Anh Khoa To"
-      ],
-      "abstract": "Selective recording can reduce the amount of wearable-camera footage a user must store and review. We use a sustained task-versus-rest state estimated from electroencephalography as a recording trigger and measure how smoothing the score changes which footage the camera would retain. In offline replay, a per-person band-power model produces a continuous score, and a three-second persistence rule requests fixed ten-second clips. Across 45 held-out working-memory blocks from fifteen sessions and five people, exponential smoothing with a one-second half-life raised the probability of ranking a task window above a rest window from 76.6% to 79.8%. It reduced requested footage by 23% and retained at least five seconds of every task block. Total retained task time fell from 902 to 697 seconds. In 51 separate surprise-task recordings, an eight-electrode scalp-layout proxy achieved 82% ranking performance, compared with 84% for the full montage and 61-65% for eyeglass positions. The montage comparison informs electrode placement for surprise detection. The replay shows why recording policies should be evaluated in seconds of footage as well as by score discrimination.",
-      "date": "2026-11-26T18:28:43.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36522v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36522v1",
-      "arxivId": "2611.36522v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Wearable"
-      ]
-    },
-    {
-      "id": "2611.36449v1",
-      "title": "Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development",
-      "authors": [
-        "Sabbir Bin Abdul Latif",
-        "Md Raihan",
-        "Md. Mahfuzul Ahsan",
-        "MD. Fakhruddin Gazzali",
-        "Jannatun Noor"
-      ],
-      "abstract": "Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inquiry and interviews with 14 developers building an application with their own tools. Developers moved planning into files the agent reads automatically, drew deliberate delegation boundaries, treated token cost as an active constraint, and let verification absorb most of the time AI saved; comprehension tracked authorship or shared convention, not seniority. Careful reading tracked less automation bias and fewer accepted bugs. We name this the competence paradox of vibe coding: a tool marketed as flattening expertise instead rewards a second, undocumented expertise in operating it, visible in instruction files teams write but never validate. We translate this into design implications and embody them in Better Skills, a proof-of-concept skill generator.",
-      "date": "2026-11-26T17:35:42.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36449v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36449v1",
-      "arxivId": "2611.36449v1",
-      "categories": [
-        "cs.SE",
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "2611.36299v1",
-      "title": "Can Robot Narrative Complexity Influence Human Production and Engagement in Collaborative Storytelling?",
-      "authors": [
-        "Carmela Calabrese",
-        "Maria Lombardi",
-        "Caterina Foglino",
-        "Marco Nasato",
-        "Federico Conti",
-        "Agnieska Wykowska",
-        "Lorenzo Natale"
-      ],
-      "abstract": "Large language models have enabled robots to engage in adaptive storytelling interactions, opening new possibilities for their use in cognitive rehabilitation. However, limited attention has been devoted to understanding how the narrative behavior of a robot influences the contribution of the human partner. This work investigates whether controlling the narrative complexity of a humanoid modulates human narrative production during collaborative storytelling. We extend a previously developed architecture by introducing an automatic narrative-complexity analyzer based on the Monitoring Indicators of Scholarly Language (MISL) framework and by tuning the generation pipeline to produce two different narrative behaviours. Experiments in a within-subject study show that participants produced significantly more words and stories with higher microstructure scores in the complex condition, aligning to robot's narrative strategy. Participants also rated stories in the Complex condition as more likable and coherent and expressed preference for this interaction mode. The results suggest that the strategy adopted by a storytelling partner can influence human narrative behavior and attunement to the robot. These findings provide a first step toward adaptive narrative human--robot interaction paradigms for cognitive stimulation and, in the longer term, assessment and rehabilitation.",
-      "date": "2026-11-26T16:00:42.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2611.36299v1",
-      "pdfUrl": "https://arxiv.org/pdf/2611.36299v1",
-      "arxivId": "2611.36299v1",
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM",
-        "Robotics",
-        "Collaboration"
       ]
     }
   ]
