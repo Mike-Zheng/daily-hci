@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T04:55:10.990Z",
+  "fetchedAt": "2026-12-20T04:45:03.268Z",
   "papers": [
     {
       "id": "2612.27242",
@@ -130,223 +130,6 @@
       ]
     },
     {
-      "id": "2612.27304",
-      "title": "PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture",
-      "authors": [
-        "Stella Salta",
-        "Miltiadis Katsaros"
-      ],
-      "abstract": "This paper introduces PromptMorph, an exploratory workflow designed to automate the generation of 3D parametric models in architecture using Large Language Models (LLMs) like chat-GPT, Python and Grasshopper. It bridges natural language and image inputs with computational design, enabling architects and designers to create editable parametric models via Python, without requiring extensive coding expertise. Central to this approach is a novel image-based prompt engineering method, specifically developed for design disciplines, which translates conceptual and visual information into Python-generated parametric geometries. As an exploratory, design-based methodology, this research serves as a proof of concept, demonstrating that LLMs can effectively translate text or image prompts into 3D parametric models. The workflow investigates the feasibility of integrating these tools, addressing challenges such as debugging and iterative refinement to ensure outputs align with complex design intent while remaining adaptable and editable. However, it also highlights the need for unified integration within design platforms and further advancement in methodologies to streamline and enhance its application. The framework demonstrates significant potential to enhance iterative design processes by producing accurate and adaptable geometries, reducing manual scripting effort and enabling faster exploration of design alternatives. It supports precise modeling outputs, valuable for later design phases, establishing a foundation for advancing LLM-assisted computational design.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27304",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27304.pdf",
-      "arxivId": "2612.27304",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.GR"
-      ],
-      "tags": [
-        "LLM",
-        "GPT"
-      ]
-    },
-    {
-      "id": "2612.27451",
-      "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
-      "authors": [
-        "Aritra Dasgupta",
-        "Naga Datha Saikiran Battula"
-      ],
-      "abstract": "Visual analytics began with a cognitive ambition rather than a graphical one: it was defined as the science of analytical reasoning carried out through a principled combination of interactivity and visual representations of data. That ambition needs to be reoriented in the modern AI era. The goal of this paper is to recalibrate what analytical reasoning looks like in human-AI collaboration, because that recalibration is what tells us how to evaluate and design these systems: a chart, a caption, or an interaction log can look thoroughly reasoned while a person did little more than approve what a model produced, and the visible trace gives no sign of the difference. What it cannot show is who actually paid the cost of the reasoning. Instead of judging critical thinking by the coherence of the final artifact, we judge it by how the cost of reasoning is borne, passed on, or lost at each handoff. The handoffs are not chosen ad hoc; they are the encode-decode transitions, where intent becomes encoding, encoding becomes artifact, and artifact becomes interpretation. As it crosses a handoff, a reasoning element can sit in one of four states: transmitted, when the human bore the cost and the trace says so; offloaded, when the model bore it in the open; misattributed, when the model bore it, but the trace credits the human; and evaporated, when no one bore it, yet the artifact carries it anyway. Three of these four states can leave behind the same visible trace, so an evaluator who reads only the finished output cannot tell the reasoning an analyst genuinely did from the convincing appearance of reasoning that no one did. Asking the analyst does not rescue the judgment either: whoever is best placed to report on a handoff usually took part in it. In high-consequence settings, tracking who paid at each handoff is what turns a trace into a diagnosis of collaboration gone wrong.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27451",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27451.pdf",
-      "arxivId": "2612.27451",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Collaboration"
-      ]
-    },
-    {
-      "id": "2612.27567",
-      "title": "Embedding Human Spatial Experience in Architectural Design Tools: An HCI Bridging Lens across Cognitive Science, Neuroscience, AI and Design",
-      "authors": [
-        "Esen K. T\\\"ut\\\"unc\\\"u",
-        "Yang Chen Lin",
-        "Lara Gregorians",
-        "Nayeon Kim",
-        "Yuqin Zhong",
-        "Bon Adriel Aseniero",
-        "Dagmara Szkurlat",
-        "Kean Walmsley",
-        "Panos Mavros"
-      ],
-      "abstract": "Architectural design shapes human spatial experience: how people perceive, navigate, feel, and act in built environments. Yet design tools, including increasingly capable AI systems, mostly evaluate geometry and physical performance rather than human experience. Relevant knowledge exists across cognitive science, neuroscience, environmental psychology, design computing, architectural practice, and HCI, but these communities differ in how they define experience, produce evidence, and translate it into design decisions. This workshop brings them together, using HCI as a bridging lens: its focus on people, interaction, and situated decisions can connect experiential evidence with design needs and tool interactions. Participants will identify concrete design questions at these intersections, explore how experience-informed tools and workflows can help designers and occupants voice concerns, interpret evidence, and compare alternatives, and build a shared research agenda. Outcomes include a research roadmap, collaboration pathways, and a shared vocabulary across communities.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27567",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27567.pdf",
-      "arxivId": "2612.27567",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Voice",
-        "Collaboration",
-        "Design Tools"
-      ]
-    },
-    {
-      "id": "2612.27601",
-      "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
-      "authors": [
-        "Zeinabsadat Saghi",
-        "Sanidhya Sanidhya",
-        "Haocong Jiang",
-        "Souti Chattopadhyay"
-      ],
-      "abstract": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers' decisions. We present ATHENA, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. ATHENA represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving writers time to resolve them. In an exploratory study, 14 participants drafting research proposals used nudges to revisit earlier ideas and examine decisions. Participants read 72% of 265 nudges and acted on 73% of these; 92 of 140 acted-on nudges were associated with an observable revision in reasoning. Responses varied by gap type and writing stage; some reconsideration left drafts unchanged. The findings suggest that comparing writers' expressed thoughts with their activity can reveal opportunities for reflection that draft-based feedback may miss.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27601",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27601.pdf",
-      "arxivId": "2612.27601",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2612.27835",
-      "title": "Human-LLM Co-Optimization of Graph-Structured Prompts for Generative Design",
-      "authors": [
-        "Jingjing Qiu",
-        "Yi-Chi Liao",
-        "Christian Holz"
-      ],
-      "abstract": "Prompts are the primary interface to steer generative models, yet crafting effective ones is difficult, especially for complex tasks like webpage design or creative writing that involve multiple interdependent components. Structured prompts decompose such tasks into modular sub-prompts, offering finer control and higher interpretability. Among different structures, Graph-of-Thoughts (GoT) represents prompts as graphs of interconnected sub-goals, but creating and refining GoTs is labor-intensive and poorly supported by automation. We introduce CoGraph, a human-LLM co-optimization framework for evolving GoT prompts. CoGraph combines human edits with LLM-driven variation in an evolutionary process, enabling the generated outcomes to progressively align with the implicit goals. Implemented as an interactive canvas, CoGraph supports iterative co-creation across diverse generative tasks. A user study on webpage generation shows that CoGraph helps participants reach satisfactory outcomes in fewer iterations and better supports them in exploring alternatives and expressing their design intent compared to manual prompting and preference-based optimization. We further show the applicability of CoGraph to broader image and video generation.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27835",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27835.pdf",
-      "arxivId": "2612.27835",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "2612.27892",
-      "title": "Mental Health Effects of a Wearable Heartbeat-Synchronized Haptic Device",
-      "authors": [
-        "Minsol Michelle Kim",
-        "Nathan W Whitmore",
-        "Phoebe Chua",
-        "Yuyang S Zhang",
-        "Isabel Wellins",
-        "Serena Pei",
-        "Anan Afrida",
-        "Pattie Maes"
-      ],
-      "abstract": "Interoception, the capacity to sense and process internal bodily signals, is strongly linked to emotional experience and mental health, but whether amplifying access to bodily signals causally improves mental well-being remains unknown. We conducted a preregistered, within-subject wearable intervention testing whether everyday cardiac haptic feedback improves psychological outcomes. Participants wore a customized watch delivering either real-time heartbeat-synchronized feedback or temporally shifted sham feedback for two weeks, with repeated measures of mental health, interoceptive accuracy, awareness, confidence, and daily mood. Feedback condition showed no significant effect on mental health, interoceptive accuracy, confidence, daily mood, or mood variability. However, exploratory analyses revealed that baseline anxiety significantly moderated the effects of feedback. Individuals with higher baseline anxiety showed significantly greater reductions in anxiety, depressive symptoms, and general distress, with significantly larger effects under sham feedback than real feedback. Baseline general distress also significantly moderated changes in depressive symptoms across conditions. Symptom improvements were not accompanied by significant increases in interoceptive accuracy, confidence, or awareness. These findings provide the first causal, in-the-wild test of interoceptive amplification on mental health. Our results suggest that it may be helpful for anxiety but appears to work by shifting the interpretation of interoceptive information rather than improving interoceptive accuracy, as initially hypothesized.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27892",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27892.pdf",
-      "arxivId": "2612.27892",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Haptics",
-        "Health",
-        "Wearable",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2612.27967",
-      "title": "FoodBody: Exploring Multidimensional Human Self-Prediction with Personalized AI Agents in Everyday Eating Decisions",
-      "authors": [
-        "Minsol Michelle Kim",
-        "Chelsea E. Boccagno",
-        "Navya Tiwari",
-        "Chenyu Zhang",
-        "Paul Pu Liang"
-      ],
-      "abstract": "Beyond improving AI's ability to model and predict users, can we help people better anticipate the outcomes of their own choices? We explore human self-prediction as an explicit design and evaluation target for personalized AI. We present FoodBody, a mobile app supporting repeated prediction-experience-reflection practice, with agents drawing on personal histories to resurface past experiences (Retrospective) or suggest forecast-informed alternatives (Prospective) at subsequent meal decisions. In a three-week mixed-methods field study (N = 34; 1,011 logged meals), participants were randomly assigned to predict either multidimensional Body outcomes or Decision satisfaction, with on-demand AI support during Week 2. Self-prediction accuracy improved significantly within both conditions during and after AI support relative to baseline; experienced decision satisfaction increased more under Decision focus; and self-reported Body-Food Choice Congruence increased from pre- to post-study. Despite higher ratings for Prospective support, interviews revealed distinct uses for both orientations, informing when and how personal agents can support human self-prediction in everyday decisions.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27967",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27967.pdf",
-      "arxivId": "2612.27967",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "tags": [
-        "Mobile"
-      ]
-    },
-    {
-      "id": "2612.28067",
-      "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
-      "authors": [
-        "Jinyu Cai",
-        "Xinling Du",
-        "Guang Yang",
-        "Liu Yang",
-        "Lijie Yao"
-      ],
-      "abstract": "We implemented EduAgent, an educational agent that teaches Python to beginners and supports their self-directed learning, and conducted a pilot study to explore learners' interaction experiences and identify improvements needed for the current prototype. Teaching large-scale programming courses with 700+ students is challenging, as teaching staff cannot answer every question immediately. AI agents can provide scalable, on-demand support, but general-purpose tools may give answers too readily, limiting active reasoning and problem-solving. This motivates educational agents to scale support while preserving learner autonomy and providing pedagogically grounded guidance. We first conducted a formative study with 40 participants to understand how students use AI for programming and what they expect from an educational agent, identifying needs for guided tutoring, structured knowledge grounding, and visual learning feedback. We then developed EduAgent, an agent for Python novices to support self-directed learning in teaching activities such as tutorials, and evaluated it in a pilot study with 6 undergraduates. Our ultimate goal is to deploy EduAgent on campus to support large-scale introductory Python teaching.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28067",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28067.pdf",
-      "arxivId": "2612.28067",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.CY"
-      ],
-      "tags": [
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.28102",
-      "title": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
-      "authors": [
-        "Haiqi Shen",
-        "Wensi Jiang",
-        "Zexuan Liu",
-        "Mengyi Wei",
-        "Yaoyao Qian",
-        "Gordon Tsai",
-        "Manika Lamba",
-        "Kyrie Zhou"
-      ],
-      "abstract": "This study examines how trolling operates as a communicative practice on Chinese social media, using 60,823 comments collected from Xiaohongshu. We combine prompt-engineered classification with large language models and qualitative thematic coding to ask what trolling attacks, why it is mounted, and how it is phrased. The analysis identifies 1,466 trolling comments and develops a topic-motivation-strategy (TMS) taxonomy with fourteen targets, ten motivations, and seven rhetorical strategies. Across the corpus, hostility toward visible achievement takes a consistent form that we call status deflation, in which a shared accomplishment is publicly reduced to something unearned, exaggerated, or unworthy of notice. Because target labels can be assigned at corpus scale, we describe how the fourteen targets distribute across the classified comments; motivations and strategies are analyzed qualitatively on a reliability-checked sample of 147 dual-coded instances. Trolling in this setting is therefore better read as patterned social conduct than as random disruption, and the taxonomy indicates which behavioral signals moderation would need to read together.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28102",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28102.pdf",
-      "arxivId": "2612.28102",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
       "id": "2612.28468",
       "title": "NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots",
       "authors": [
@@ -394,27 +177,6 @@
       ]
     },
     {
-      "id": "2612.28512",
-      "title": "Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics",
-      "authors": [
-        "Victoria Vziatysheva"
-      ],
-      "abstract": "Used by millions of people worldwide, AI chatbots are becoming a major source of information on a range of issues, including politics. However, with their extensive personalization and sensitivity to feedback, AI chatbots have the potential to amplify politically motivated reasoning, which occurs when individuals interpret new information in line with their ideology. Yet, little research has been done on the relationship between motivated reasoning and AI chatbot use. In this preregistered online experiment with 591 Swiss participants, I examined whether users evaluate AI-attributed information about migration in line with their political beliefs. I found that motivated reasoning influenced perceptions of AI responses, leading participants to agree more with attitude-consistent responses and to consider them more objective, albeit these effects were asymmetric across conditions. I also show a nuanced role for cognitive factors: in particular, an inclination towards effortful thinking amplified motivated reasoning, though it was generally associated with more skeptical perceptions of AI responses. Finally, I demonstrate that perceptions of AI-attributed political information are largely driven by attitudes toward AI, with users who trust AI chatbots and report a greater understanding of how they work tending to judge a specific response more favorably, regardless of its ideological congruence.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28512",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28512.pdf",
-      "arxivId": "2612.28512",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Chatbot",
-        "Emotion",
-        "Trust"
-      ]
-    },
-    {
       "id": "2612.28525",
       "title": "Evaluating an Agentic Hyper-Communication Framework for Optimized Human Deliberation Across Distributed Teams",
       "authors": [
@@ -434,391 +196,6 @@
         "cs.HC"
       ],
       "tags": []
-    },
-    {
-      "id": "2612.29059",
-      "title": "The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death",
-      "authors": [
-        "Supriya Khadka",
-        "Dhiman Goswami",
-        "Sanchari Das"
-      ],
-      "abstract": "Digital systems continue to govern accounts, devices, data, and recovery channels after the account holder dies, even though security and privacy mechanisms are usually designed around a user who can authenticate, consent, recover access, object, or clarify intent. We introduce post-user security to describe the security and privacy problems that emerge when digital systems continue operating after the user can no longer act. To examine these problems in practice, we conducted an empirical content analysis of 800 Reddit posts about post-mortem digital privacy and security. We coded posts across eight dimensions: digital asset, actor requesting access, desired action, privacy tension, access barrier, policy gap, emotional context, and risk type, and analyzed relationships using descriptive statistics and bias-corrected Cramer's $V$. Our findings show that post-mortem digital privacy extends beyond social media memorialization and digital inheritance: phones and devices were the most common digital asset category (29.9%), socially connected actors made most claims (70.6%), and data loss was the dominant risk (49.1%). Reported governance gaps also spanned multiple institutional layers, including device access, absent legacy planning, unclear platform processes, fraud response, and legal uncertainty. Based on these findings, we derive a Post-Mortem Digital Governance Framework and apply it to policy design, showing how post-mortem governance can move toward purpose-limited, asset-specific, actor-sensitive, and context-aware mechanisms.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.29059",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29059.pdf",
-      "arxivId": "2612.29059",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Privacy",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2612.27497",
-      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
-      "authors": [
-        "Franka Anyama Undie",
-        "Victor Agorye Undie",
-        "Akomaye Jeremiah Ikwen",
-        "Michelle Uke Eraye"
-      ],
-      "abstract": "Reducing wearable signals to summary statistics raises two questions: how well do the resulting classifiers generalize to unseen participants, and which sensor groups contribute to recognition? We evaluated X-MECH using 26 mean and standard-deviation descriptors derived from 13 PAMAP2 wearable channels over 200-record activity-aligned windows. Eight-subject leave-one-subject-out evaluation included 9,627 windows representing 12 activities. Under a harmonized evaluation policy, a 500-tree Random Forest achieved 82.81% $\\pm$ 5.38% participant-average accuracy and 80.32% $\\pm$ 7.48% macro-F1, compared with 78.86% $\\pm$ 9.77% accuracy and 76.06% $\\pm$ 11.96% macro-F1 for a fixed-parameter radial-basis SVM; the paired accuracy difference was not significant (Wilcoxon p = 0.5469). A controlled 500-tree feature ablation showed 84.30% mean accuracy with 18 acceleration descriptors and 84.59% with 20 acceleration-plus-heart-rate descriptors, versus 82.81% with all 26 descriptors; neither improvement was statistically significant (p = 0.8438 for each). Exploratory grouped permutation analyses identified substantial reliance on acceleration channels, but feature dependence varied by participant. The 26-value representation contains 99.0% fewer numerical elements than a 2,600-value reference window, without measured transmission or energy savings. Because original window formation used activity annotations and noncausal interpolation, these findings concern retrospective participant-held-out recognition, not autonomous streaming or clinical deployment.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27497",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27497.pdf",
-      "arxivId": "2612.27497",
-      "categories": [
-        "cs.HC",
-        "cs.LG",
-        "cs.AI"
-      ],
-      "tags": [
-        "Health",
-        "Wearable"
-      ]
-    },
-    {
-      "id": "2612.27644",
-      "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach",
-      "authors": [
-        "Victor M. Zavala",
-        "Angan Mukherjee",
-        "Joseph C. Flory"
-      ],
-      "abstract": "We present a perspective on what digital twins are and how they can serve chemical engineering research, education, and outreach. We view a digital twin as a virtual replica of a physical system that provides an immersive experience of its behavior, as a flight simulator does for an aircraft, and that can be used offline or connected to online data. We outline the key interconnected elements of a digital twin: data, physics, decisions, visualization, and inference. We argue that visualization is a central element of a digital twin that enables a realistic, interactive, 3D rendering of the system that is driven by a physical model and by data; inference is also a key element, as this extends visualization to variables that cannot be observed (e.g., internal states). Because a twin integrates these elements in a single object that can be examined at several scales (e.g., from molecular to equipment and to process scales), it also fosters systems thinking and multi-scale thinking. We emphasize that the creation of digital twins has been greatly facilitated by the emergence of large language models, which make it easier to generate, orchestrate, and validate visual renderings, physical models, algorithms, and interfaces that a twin requires. This allows practitioners and students to build twins, but we highlight that verification via engineering judgment and data is key to enable realism and consistency. We also highlight the synergy between digital twins and video games, in order to emphasize how twins are powerful tools that enable education and outreach. We describe the concept, philosophy, and workflow that we used to design a collection of twins with a state-of-the-art language model that connect different chemical engineering concepts and that target different uses and audiences.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27644",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27644.pdf",
-      "arxivId": "2612.27644",
-      "categories": [
-        "cs.HC",
-        "eess.SY",
-        "cs.CY",
-        "cs.ET",
-        "cs.SY"
-      ],
-      "tags": [
-        "LLM",
-        "Visualization",
-        "Gaming",
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.27764",
-      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-      "authors": [
-        "Farnaz Sadat Mirnezami",
-        "Heidar Davoudi",
-        "Ali Neshati"
-      ],
-      "abstract": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal causal structure, ranks candidate upstream explanations, verifies the resulting pathways against medical evidence, and generates evidence-grounded health narratives. We evaluate the framework on longitudinal smartwatch data by assessing the performance of its individual components, comparing approaches for retrieving medical evidence, and evaluating the generated health narratives through automated assessment and physician evaluation.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27764",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27764.pdf",
-      "arxivId": "2612.27764",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "tags": [
-        "Health",
-        "Wearable"
-      ]
-    },
-    {
-      "id": "2612.27821",
-      "title": "A Dataset Catalog for Scientific Visualization",
-      "authors": [
-        "Huyen N. Nguyen",
-        "Pascal Grosset",
-        "Li-Ta Lo",
-        "Roxana Bujack"
-      ],
-      "abstract": "Scientific visualization (SciVis) relies on scientific data. Finding suitable datasets, however, is challenging because they are distributed across institutions and servers. To address this challenge, we developed a centralized catalog that contains references to scientific datasets to support their discovery and reuse. The current prototype contains 103 entries from seven collections, with descriptions, source links, and information about data formats, scope, and estimated download sizes. We developed this prototype as both a working resource and a basis for gathering feedback from the SciVis community. This paper describes the motivation, current functionality, and next steps toward a sustainable, community-driven catalog. We plan and look forward to involving community members in refining and extending the catalog into a shared, community-driven resource that will better serve researchers, practitioners, educators, and students.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27821",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27821.pdf",
-      "arxivId": "2612.27821",
-      "categories": [
-        "cs.HC",
-        "cs.GR",
-        "cs.DL"
-      ],
-      "tags": [
-        "Visualization",
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.27976",
-      "title": "NeuroEdge SoC: Characterizing Latency--Resource Trade-offs of HW/SW Partitioning in a CNN-Based EEG Seizure Detector",
-      "authors": [
-        "Sarthak Antal",
-        "Ayan Biswas"
-      ],
-      "abstract": "Continuous seizure detection needs one decision per second from multichannel EEG, so data movement and duty cycle matter as much as arithmetic throughput. We present NeuroEdge SoC, a MicroBlaze-based system on a Spartan-7 XC7S50 (Real Digital Urbana board) that runs a 17,814-parameter squeeze-and-excitation CNN on 18-channel EEG, and use it to characterize how the hardware/software (HW/SW) boundary trades latency against resources. Because the short-time Fourier transform is a strided convolution, one 16-lane shared convolution engine (SCE) in SystemVerilog serves both the spectral front end and the CNN. Four partitions (C0-C3) run on one bitstream at 100 MHz. On the board, the median decision latency falls from 1,218.0 ms (all software) to 540.8 ms (2.25x), with alarms identical to the software reference on all 448 decisions over four CHB-MIT recordings. Cycle-level attribution shows the SCE busy for only 2.97 ms per decision: AXI4-Lite programmed I/O (~57 CPU cycles per word) and the remaining software set the latency and bound this partition at 3.2x.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.27976",
-      "pdfUrl": "https://arxiv.org/pdf/2612.27976.pdf",
-      "arxivId": "2612.27976",
-      "categories": [
-        "cs.HC",
-        "cs.AR"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2612.28180",
-      "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
-      "authors": [
-        "Bertram Taetz",
-        "Janki Dodiya",
-        "Armin Grasnick",
-        "Gabriele Bleser-Taetz"
-      ],
-      "abstract": "Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial XR motion-agent architecture and offline prototype, IMA-XR generalizes the system perspective by integrating multimodal capture, scene-aware reasoning, motion-language processing, hybrid modular memory, and embodied execution in a closed interaction loop. It outlines a continual-learning design that combines retrieval-based in-context adaptation with parameter-efficient in-weight learning, and discusses proactive clarification and contact-aware physical interaction as architectural capabilities. Four application scenarios, sign-language assistance, humanoid robotics and assembly, industrial ergonomics, and healthcare, illustrate the intended scope. Finally, the paper proposes evaluation dimensions for motion-language quality, scene and contact consistency, real-time performance, continual adaptation, and user-centered effectiveness. The contribution is architectural and conceptual: a complete implementation and empirical validation of the integrated framework remain future work.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28180",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28180.pdf",
-      "arxivId": "2612.28180",
-      "categories": [
-        "cs.HC",
-        "cs.RO",
-        "cs.AI"
-      ],
-      "tags": [
-        "XR",
-        "Robotics",
-        "Education",
-        "Health"
-      ]
-    },
-    {
-      "id": "2612.28355",
-      "title": "MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research",
-      "authors": [
-        "Wajdi Zaghouani",
-        "Md. Rafiul Biswas",
-        "Abir Sidilemine",
-        "Mabrouka Bessghaier"
-      ],
-      "abstract": "A typical text classification study moves through several tools: a corpus is chosen and described in one, labelled in a second, modelled in a third and written up in a fourth. Each hand-over is a chance for a silent error, such as a prediction file joined to the wrong labels, a table that predates a label correction, or Arabic text that was normalised on the way. MARSAD is a multilingual web workbench, with particular depth for Arabic, that keeps these steps in one system: corpus discovery, 170 browser-side analyses, collaborative annotation and classifier benchmarking. This paper describes the system and its traceability layer: run records with hashes, a history of every label revision with replay of any past state, and a standalone verifier that recomputes a results table from labels and predictions. We evaluate correctness against independent reference implementations and hand-checked fixtures, plant 14 known faults in an experiment, run the same checks on real test sets in Arabic, English, French and code-mixed Hindi (560 faults on the models' own predictions), and report a user study with 12 outside participants (mean System Usability Scale score 81.2). MARSAD's checks caught all 14 with no false alarm on four valid controls; a conventional pandas and scikit-learn notebook with standard join checks let 6 of the 10 faults that applied to it pass without warning; a hardened notebook caught all 14, at the cost of 28 extra lines of checks that MARSAD performs and records by default. We report what is not yet built and what was not measured. A demo is at https://app.marsadlab.com/demo/; the verifier, the fault experiment and both notebooks are at https://github.com/wajdiz/marsad-verifier.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28355",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28355.pdf",
-      "arxivId": "2612.28355",
-      "categories": [
-        "cs.HC",
-        "cs.CL"
-      ],
-      "tags": [
-        "NLP",
-        "Usability",
-        "Collaboration",
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.28679",
-      "title": "The Non-Player Character Bank",
-      "authors": [
-        "Xiao Zhang",
-        "Qianru Meng",
-        "Huiyuan Lai"
-      ],
-      "abstract": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28679",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28679.pdf",
-      "arxivId": "2612.28679",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.CL",
-        "cs.GT"
-      ],
-      "tags": [
-        "LLM",
-        "Gaming"
-      ]
-    },
-    {
-      "id": "2612.28886",
-      "title": "User Satisfaction Prediction in the Era of AI-Generated Summaries at NAVER",
-      "authors": [
-        "Jina Lee",
-        "Young-In Song",
-        "Jung Ah Park",
-        "Hee-Cheol Seo",
-        "Tetsuya Sakai"
-      ],
-      "abstract": "AI-generated summaries placed above the organic results, such as NAVER's AI Briefing (AIB), let searchers find an answer without clicking. As a result, a satisfied searcher and one who gave up can leave the same trace in the log, and click-based measures of satisfaction become unreliable. We study session-level satisfaction on NAVER through a user study in which participants recorded 1,523 search sessions with a Whale browser extension that logs various user behaviours with satisfaction labels on a 5-point scale. An LLM judge given only a behavioural record of each search session, without any explicit user input, agrees with participants' gold labels at a Quadratic Weighted Kappa (QWK) of 0.484, with similar agreement across three different task types. Moreover, satisfaction is closely associated with how far the searcher scrolls and whether they use the AIB: sessions that reach deeper into the Search Engine Results Page (SERP) are rated lower, while sessions in which the searcher used the AIB are rated higher. We present an LLM-based framework that predicts user satisfaction on a real-world search platform using only the behaviour and content recorded in search logs. Predicting satisfaction at scale can reveal where searchers struggle, helping the platform identify their pain points.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28886",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28886.pdf",
-      "arxivId": "2612.28886",
-      "categories": [
-        "cs.HC",
-        "cs.IR"
-      ],
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "2612.28889",
-      "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
-      "authors": [
-        "Dimitrios Chiotis",
-        "Matina Trachana"
-      ],
-      "abstract": "Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer presentations across six lectures comprising 18 hours of teaching material. A retrospective case study examines differences between initial and final source files, supported by preserved lecturer-GenAI conversations. Recorded interventions are classified into mathematical, pedagogical, visual and technical categories. The analysis identified 174 unique interventions receiving 220 overlapping category assignments. Pedagogical, visual and mathematical interventions occurred at comparable frequencies, with fewer technical adjustments. Of 46 interventions assigned two categories, 45 combined mathematical and pedagogical purposes. The conversations illustrate iterative prompting and lecturer review. The study contributes a four-category taxonomy for classifying revisions and a proposed framework for lecturer review of GenAI-generated presentations. The findings describe the lecturer's role in adapting content for teaching while retaining responsibility for the final material.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28889",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28889.pdf",
-      "arxivId": "2612.28889",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "tags": [
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.28948",
-      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-      "authors": [
-        "Shihao Xu",
-        "Mingcong Zuo",
-        "Xinying Zhang",
-        "Zhenlin Zhang",
-        "Jiani Cheng",
-        "Wenbo Wang",
-        "Weiling Chen",
-        "Yuqi Zhang",
-        "Yuting Yan",
-        "Jingwen Jin",
-        "Haiyang Geng",
-        "Dongjie Tao",
-        "Minghao Wang"
-      ],
-      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.28948",
-      "pdfUrl": "https://arxiv.org/pdf/2612.28948.pdf",
-      "arxivId": "2612.28948",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "tags": [
-        "LLM",
-        "Health",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2612.29118",
-      "title": "Quantifying Modality Contribution in Continuous User Memory",
-      "authors": [
-        "Yurii Laba",
-        "Kyrylo Yemets",
-        "Viktor Zozulia",
-        "Yana Kurliak",
-        "Mariya Hirna"
-      ],
-      "abstract": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different modalities contribute to persistent memory representations and proposes methods for consolidating complementary modality-specific information into a compact and compute-efficient combination of modalities. We evaluate four desktop modalities: screen pixels, OCR text, accessibility trees, and interaction metadata, individually and in combinations. We additionally compare four proposition-merging strategies that reduce redundancy, incorporate temporal information, and control memory growth. Because repeated observations may restate existing knowledge, reflect updates, or capture recurring patterns, effective consolidation must distinguish redundant from novel, updated, and cyclic information. Our results show that Screen and OCR are the most accurate and stable individual modalities, with further gains from all pairwise combinations. At the same time, accessibility trees combined with interaction metadata offer the best overall trade-off between performance and computational efficiency. These findings highlight the complementary roles of modality selection and memory consolidation: modalities determine what user knowledge is captured, while consolidation determines what persists over time. Quantifying modality contribution together with proposition consolidation provides a principled basis for building compact, informative user representations for personalized and agentic information retrieval systems.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.29118",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29118.pdf",
-      "arxivId": "2612.29118",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.CL",
-        "cs.IR"
-      ],
-      "tags": [
-        "Accessibility"
-      ]
-    },
-    {
-      "id": "2612.29127",
-      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-      "authors": [
-        "Samuel Thio",
-        "David Tang",
-        "Gordon Forbes",
-        "James Roberts",
-        "Joseph Mayhew",
-        "Armaan Wallia",
-        "Titus Murphy",
-        "Justin Healy",
-        "Saif Latifi",
-        "Daniel Stahl",
-        "Thomas Searle",
-        "James T H Teo",
-        "Yali Du",
-        "Richard Dobson"
-      ],
-      "abstract": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.29127",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29127.pdf",
-      "arxivId": "2612.29127",
-      "categories": [
-        "cs.HC",
-        "cs.CL",
-        "cs.AI"
-      ],
-      "tags": [
-        "LLM",
-        "Health"
-      ]
-    },
-    {
-      "id": "2612.29398",
-      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-      "authors": [
-        "Matthew Gombolay"
-      ],
-      "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
-      "date": "2026-12-18T05:00:00.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.29398",
-      "pdfUrl": "https://arxiv.org/pdf/2612.29398.pdf",
-      "arxivId": "2612.29398",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.LG",
-        "cs.MA"
-      ],
-      "tags": [
-        "Robotics",
-        "Gaming",
-        "Education"
-      ]
     },
     {
       "id": "2604.03050",
@@ -1048,6 +425,385 @@
       "tags": [
         "Accessibility",
         "Privacy"
+      ]
+    },
+    {
+      "id": "2612.29398v1",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "authors": [
+        "Matthew Gombolay"
+      ],
+      "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
+      "date": "2026-12-17T18:52:19.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29398v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29398v1",
+      "arxivId": "2612.29398v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "tags": [
+        "Robotics",
+        "Gaming",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.29127v1",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "authors": [
+        "Samuel Thio",
+        "David Tang",
+        "Gordon Forbes",
+        "James Roberts",
+        "Joseph Mayhew",
+        "Armaan Wallia",
+        "Titus Murphy",
+        "Justin Healy",
+        "Saif Latifi",
+        "Daniel Stahl",
+        "Thomas Searle",
+        "James T H Teo",
+        "Yali Du",
+        "Richard Dobson"
+      ],
+      "abstract": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution.",
+      "date": "2026-12-17T16:51:58.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29127v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29127v1",
+      "arxivId": "2612.29127v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM",
+        "Health"
+      ]
+    },
+    {
+      "id": "2612.29118v1",
+      "title": "Quantifying Modality Contribution in Continuous User Memory",
+      "authors": [
+        "Yurii Laba",
+        "Kyrylo Yemets",
+        "Viktor Zozulia",
+        "Yana Kurliak",
+        "Mariya Hirna"
+      ],
+      "abstract": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different modalities contribute to persistent memory representations and proposes methods for consolidating complementary modality-specific information into a compact and compute-efficient combination of modalities. We evaluate four desktop modalities: screen pixels, OCR text, accessibility trees, and interaction metadata, individually and in combinations. We additionally compare four proposition-merging strategies that reduce redundancy, incorporate temporal information, and control memory growth. Because repeated observations may restate existing knowledge, reflect updates, or capture recurring patterns, effective consolidation must distinguish redundant from novel, updated, and cyclic information. Our results show that Screen and OCR are the most accurate and stable individual modalities, with further gains from all pairwise combinations. At the same time, accessibility trees combined with interaction metadata offer the best overall trade-off between performance and computational efficiency. These findings highlight the complementary roles of modality selection and memory consolidation: modalities determine what user knowledge is captured, while consolidation determines what persists over time. Quantifying modality contribution together with proposition consolidation provides a principled basis for building compact, informative user representations for personalized and agentic information retrieval systems.",
+      "date": "2026-12-17T16:48:13.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29118v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29118v1",
+      "arxivId": "2612.29118v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.IR"
+      ],
+      "tags": [
+        "Accessibility"
+      ]
+    },
+    {
+      "id": "2612.29059v1",
+      "title": "The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death",
+      "authors": [
+        "Supriya Khadka",
+        "Dhiman Goswami",
+        "Sanchari Das"
+      ],
+      "abstract": "Digital systems continue to govern accounts, devices, data, and recovery channels after the account holder dies, even though security and privacy mechanisms are usually designed around a user who can authenticate, consent, recover access, object, or clarify intent. We introduce post-user security to describe the security and privacy problems that emerge when digital systems continue operating after the user can no longer act. To examine these problems in practice, we conducted an empirical content analysis of 800 Reddit posts about post-mortem digital privacy and security. We coded posts across eight dimensions: digital asset, actor requesting access, desired action, privacy tension, access barrier, policy gap, emotional context, and risk type, and analyzed relationships using descriptive statistics and bias-corrected Cramer's $V$. Our findings show that post-mortem digital privacy extends beyond social media memorialization and digital inheritance: phones and devices were the most common digital asset category (29.9%), socially connected actors made most claims (70.6%), and data loss was the dominant risk (49.1%). Reported governance gaps also spanned multiple institutional layers, including device access, absent legacy planning, unclear platform processes, fraud response, and legal uncertainty. Based on these findings, we derive a Post-Mortem Digital Governance Framework and apply it to policy design, showing how post-mortem governance can move toward purpose-limited, asset-specific, actor-sensitive, and context-aware mechanisms.",
+      "date": "2026-12-17T16:19:51.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29059v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.29059v1",
+      "arxivId": "2612.29059v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Privacy",
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.28948v1",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "authors": [
+        "Shihao Xu",
+        "Mingcong Zuo",
+        "Xinying Zhang",
+        "Zhenlin Zhang",
+        "Jiani Cheng",
+        "Wenbo Wang",
+        "Weiling Chen",
+        "Yuqi Zhang",
+        "Yuting Yan",
+        "Jingwen Jin",
+        "Haiyang Geng",
+        "Dongjie Tao",
+        "Minghao Wang"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "date": "2026-12-17T15:38:24.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28948v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28948v1",
+      "arxivId": "2612.28948v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM",
+        "Health",
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.28889v1",
+      "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+      "authors": [
+        "Dimitrios Chiotis",
+        "Matina Trachana"
+      ],
+      "abstract": "Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer presentations across six lectures comprising 18 hours of teaching material. A retrospective case study examines differences between initial and final source files, supported by preserved lecturer-GenAI conversations. Recorded interventions are classified into mathematical, pedagogical, visual and technical categories. The analysis identified 174 unique interventions receiving 220 overlapping category assignments. Pedagogical, visual and mathematical interventions occurred at comparable frequencies, with fewer technical adjustments. Of 46 interventions assigned two categories, 45 combined mathematical and pedagogical purposes. The conversations illustrate iterative prompting and lecturer review. The study contributes a four-category taxonomy for classifying revisions and a proposed framework for lecturer review of GenAI-generated presentations. The findings describe the lecturer's role in adapting content for teaching while retaining responsibility for the final material.",
+      "date": "2026-12-17T15:13:16.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28889v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28889v1",
+      "arxivId": "2612.28889v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "tags": [
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.28886v1",
+      "title": "User Satisfaction Prediction in the Era of AI-Generated Summaries at NAVER",
+      "authors": [
+        "Jina Lee",
+        "Young-In Song",
+        "Jung Ah Park",
+        "Hee-Cheol Seo",
+        "Tetsuya Sakai"
+      ],
+      "abstract": "AI-generated summaries placed above the organic results, such as NAVER's AI Briefing (AIB), let searchers find an answer without clicking. As a result, a satisfied searcher and one who gave up can leave the same trace in the log, and click-based measures of satisfaction become unreliable. We study session-level satisfaction on NAVER through a user study in which participants recorded 1,523 search sessions with a Whale browser extension that logs various user behaviours with satisfaction labels on a 5-point scale. An LLM judge given only a behavioural record of each search session, without any explicit user input, agrees with participants' gold labels at a Quadratic Weighted Kappa (QWK) of 0.484, with similar agreement across three different task types. Moreover, satisfaction is closely associated with how far the searcher scrolls and whether they use the AIB: sessions that reach deeper into the Search Engine Results Page (SERP) are rated lower, while sessions in which the searcher used the AIB are rated higher. We present an LLM-based framework that predicts user satisfaction on a real-world search platform using only the behaviour and content recorded in search logs. Predicting satisfaction at scale can reveal where searchers struggle, helping the platform identify their pain points.",
+      "date": "2026-12-17T15:11:54.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28886v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28886v1",
+      "arxivId": "2612.28886v1",
+      "categories": [
+        "cs.IR",
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.28679v1",
+      "title": "The Non-Player Character Bank",
+      "authors": [
+        "Xiao Zhang",
+        "Qianru Meng",
+        "Huiyuan Lai"
+      ],
+      "abstract": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
+      "date": "2026-12-17T13:37:32.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28679v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28679v1",
+      "arxivId": "2612.28679v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.GT",
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM",
+        "Gaming"
+      ]
+    },
+    {
+      "id": "2612.28512v1",
+      "title": "Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics",
+      "authors": [
+        "Victoria Vziatysheva"
+      ],
+      "abstract": "Used by millions of people worldwide, AI chatbots are becoming a major source of information on a range of issues, including politics. However, with their extensive personalization and sensitivity to feedback, AI chatbots have the potential to amplify politically motivated reasoning, which occurs when individuals interpret new information in line with their ideology. Yet, little research has been done on the relationship between motivated reasoning and AI chatbot use. In this preregistered online experiment with 591 Swiss participants, I examined whether users evaluate AI-attributed information about migration in line with their political beliefs. I found that motivated reasoning influenced perceptions of AI responses, leading participants to agree more with attitude-consistent responses and to consider them more objective, albeit these effects were asymmetric across conditions. I also show a nuanced role for cognitive factors: in particular, an inclination towards effortful thinking amplified motivated reasoning, though it was generally associated with more skeptical perceptions of AI responses. Finally, I demonstrate that perceptions of AI-attributed political information are largely driven by attitudes toward AI, with users who trust AI chatbots and report a greater understanding of how they work tending to judge a specific response more favorably, regardless of its ideological congruence.",
+      "date": "2026-12-17T12:14:43.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28512v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28512v1",
+      "arxivId": "2612.28512v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Chatbot",
+        "Emotion",
+        "Trust"
+      ]
+    },
+    {
+      "id": "2612.28355v1",
+      "title": "MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research",
+      "authors": [
+        "Wajdi Zaghouani",
+        "Md. Rafiul Biswas",
+        "Abir Sidilemine",
+        "Mabrouka Bessghaier"
+      ],
+      "abstract": "A typical text classification study moves through several tools: a corpus is chosen and described in one, labelled in a second, modelled in a third and written up in a fourth. Each hand-over is a chance for a silent error, such as a prediction file joined to the wrong labels, a table that predates a label correction, or Arabic text that was normalised on the way. MARSAD is a multilingual web workbench, with particular depth for Arabic, that keeps these steps in one system: corpus discovery, 170 browser-side analyses, collaborative annotation and classifier benchmarking. This paper describes the system and its traceability layer: run records with hashes, a history of every label revision with replay of any past state, and a standalone verifier that recomputes a results table from labels and predictions. We evaluate correctness against independent reference implementations and hand-checked fixtures, plant 14 known faults in an experiment, run the same checks on real test sets in Arabic, English, French and code-mixed Hindi (560 faults on the models' own predictions), and report a user study with 12 outside participants (mean System Usability Scale score 81.2). MARSAD's checks caught all 14 with no false alarm on four valid controls; a conventional pandas and scikit-learn notebook with standard join checks let 6 of the 10 faults that applied to it pass without warning; a hardened notebook caught all 14, at the cost of 28 extra lines of checks that MARSAD performs and records by default. We report what is not yet built and what was not measured. A demo is at https://app.marsadlab.com/demo/; the verifier, the fault experiment and both notebooks are at https://github.com/wajdiz/marsad-verifier.",
+      "date": "2026-12-17T10:33:17.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28355v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28355v1",
+      "arxivId": "2612.28355v1",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ],
+      "tags": [
+        "NLP",
+        "Usability",
+        "Collaboration",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.28180v1",
+      "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
+      "authors": [
+        "Bertram Taetz",
+        "Janki Dodiya",
+        "Armin Grasnick",
+        "Gabriele Bleser-Taetz"
+      ],
+      "abstract": "Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial XR motion-agent architecture and offline prototype, IMA-XR generalizes the system perspective by integrating multimodal capture, scene-aware reasoning, motion-language processing, hybrid modular memory, and embodied execution in a closed interaction loop. It outlines a continual-learning design that combines retrieval-based in-context adaptation with parameter-efficient in-weight learning, and discusses proactive clarification and contact-aware physical interaction as architectural capabilities. Four application scenarios, sign-language assistance, humanoid robotics and assembly, industrial ergonomics, and healthcare, illustrate the intended scope. Finally, the paper proposes evaluation dimensions for motion-language quality, scene and contact consistency, real-time performance, continual adaptation, and user-centered effectiveness. The contribution is architectural and conceptual: a complete implementation and empirical validation of the integrated framework remain future work.",
+      "date": "2026-12-17T08:33:58.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28180v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28180v1",
+      "arxivId": "2612.28180v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "tags": [
+        "XR",
+        "Robotics",
+        "Education",
+        "Health"
+      ]
+    },
+    {
+      "id": "2612.28102v1",
+      "title": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
+      "authors": [
+        "Haiqi Shen",
+        "Wensi Jiang",
+        "Zexuan Liu",
+        "Mengyi Wei",
+        "Yaoyao Qian",
+        "Gordon Tsai",
+        "Manika Lamba",
+        "Kyrie Zhou"
+      ],
+      "abstract": "This study examines how trolling operates as a communicative practice on Chinese social media, using 60,823 comments collected from Xiaohongshu. We combine prompt-engineered classification with large language models and qualitative thematic coding to ask what trolling attacks, why it is mounted, and how it is phrased. The analysis identifies 1,466 trolling comments and develops a topic-motivation-strategy (TMS) taxonomy with fourteen targets, ten motivations, and seven rhetorical strategies. Across the corpus, hostility toward visible achievement takes a consistent form that we call status deflation, in which a shared accomplishment is publicly reduced to something unearned, exaggerated, or unworthy of notice. Because target labels can be assigned at corpus scale, we describe how the fourteen targets distribute across the classified comments; motivations and strategies are analyzed qualitatively on a reliability-checked sample of 147 dual-coded instances. Trolling in this setting is therefore better read as patterned social conduct than as random disruption, and the taxonomy indicates which behavioral signals moderation would need to read together.",
+      "date": "2026-12-17T07:36:22.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28102v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28102v1",
+      "arxivId": "2612.28102v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.28067v1",
+      "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
+      "authors": [
+        "Jinyu Cai",
+        "Xinling Du",
+        "Guang Yang",
+        "Liu Yang",
+        "Lijie Yao"
+      ],
+      "abstract": "We implemented EduAgent, an educational agent that teaches Python to beginners and supports their self-directed learning, and conducted a pilot study to explore learners' interaction experiences and identify improvements needed for the current prototype. Teaching large-scale programming courses with 700+ students is challenging, as teaching staff cannot answer every question immediately. AI agents can provide scalable, on-demand support, but general-purpose tools may give answers too readily, limiting active reasoning and problem-solving. This motivates educational agents to scale support while preserving learner autonomy and providing pedagogically grounded guidance. We first conducted a formative study with 40 participants to understand how students use AI for programming and what they expect from an educational agent, identifying needs for guided tutoring, structured knowledge grounding, and visual learning feedback. We then developed EduAgent, an agent for Python novices to support self-directed learning in teaching activities such as tutorials, and evaluated it in a pilot study with 6 undergraduates. Our ultimate goal is to deploy EduAgent on campus to support large-scale introductory Python teaching.",
+      "date": "2026-12-17T07:11:48.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28067v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.28067v1",
+      "arxivId": "2612.28067v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "tags": [
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.27976v1",
+      "title": "NeuroEdge SoC: Characterizing Latency--Resource Trade-offs of HW/SW Partitioning in a CNN-Based EEG Seizure Detector",
+      "authors": [
+        "Sarthak Antal",
+        "Ayan Biswas"
+      ],
+      "abstract": "Continuous seizure detection needs one decision per second from multichannel EEG, so data movement and duty cycle matter as much as arithmetic throughput. We present NeuroEdge SoC, a MicroBlaze-based system on a Spartan-7 XC7S50 (Real Digital Urbana board) that runs a 17,814-parameter squeeze-and-excitation CNN on 18-channel EEG, and use it to characterize how the hardware/software (HW/SW) boundary trades latency against resources. Because the short-time Fourier transform is a strided convolution, one 16-lane shared convolution engine (SCE) in SystemVerilog serves both the spectral front end and the CNN. Four partitions (C0-C3) run on one bitstream at 100 MHz. On the board, the median decision latency falls from 1,218.0 ms (all software) to 540.8 ms (2.25x), with alarms identical to the software reference on all 448 decisions over four CHB-MIT recordings. Cycle-level attribution shows the SCE busy for only 2.97 ms per decision: AXI4-Lite programmed I/O (~57 CPU cycles per word) and the remaining software set the latency and bound this partition at 3.2x.",
+      "date": "2026-12-17T05:56:29.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27976v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27976v1",
+      "arxivId": "2612.27976v1",
+      "categories": [
+        "cs.AR",
+        "cs.HC"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.27967v1",
+      "title": "FoodBody: Exploring Multidimensional Human Self-Prediction with Personalized AI Agents in Everyday Eating Decisions",
+      "authors": [
+        "Minsol Michelle Kim",
+        "Chelsea E. Boccagno",
+        "Navya Tiwari",
+        "Chenyu Zhang",
+        "Paul Pu Liang"
+      ],
+      "abstract": "Beyond improving AI's ability to model and predict users, can we help people better anticipate the outcomes of their own choices? We explore human self-prediction as an explicit design and evaluation target for personalized AI. We present FoodBody, a mobile app supporting repeated prediction-experience-reflection practice, with agents drawing on personal histories to resurface past experiences (Retrospective) or suggest forecast-informed alternatives (Prospective) at subsequent meal decisions. In a three-week mixed-methods field study (N = 34; 1,011 logged meals), participants were randomly assigned to predict either multidimensional Body outcomes or Decision satisfaction, with on-demand AI support during Week 2. Self-prediction accuracy improved significantly within both conditions during and after AI support relative to baseline; experienced decision satisfaction increased more under Decision focus; and self-reported Body-Food Choice Congruence increased from pre- to post-study. Despite higher ratings for Prospective support, interviews revealed distinct uses for both orientations, informing when and how personal agents can support human self-prediction in everyday decisions.",
+      "date": "2026-12-17T05:50:33.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27967v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27967v1",
+      "arxivId": "2612.27967v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "tags": [
+        "Mobile"
       ]
     },
     {
@@ -1736,6 +1492,227 @@
       "tags": []
     },
     {
+      "id": "2612.27892v1",
+      "title": "Mental Health Effects of a Wearable Heartbeat-Synchronized Haptic Device",
+      "authors": [
+        "Minsol Michelle Kim",
+        "Nathan W Whitmore",
+        "Phoebe Chua",
+        "Yuyang S Zhang",
+        "Isabel Wellins",
+        "Serena Pei",
+        "Anan Afrida",
+        "Pattie Maes"
+      ],
+      "abstract": "Interoception, the capacity to sense and process internal bodily signals, is strongly linked to emotional experience and mental health, but whether amplifying access to bodily signals causally improves mental well-being remains unknown. We conducted a preregistered, within-subject wearable intervention testing whether everyday cardiac haptic feedback improves psychological outcomes. Participants wore a customized watch delivering either real-time heartbeat-synchronized feedback or temporally shifted sham feedback for two weeks, with repeated measures of mental health, interoceptive accuracy, awareness, confidence, and daily mood. Feedback condition showed no significant effect on mental health, interoceptive accuracy, confidence, daily mood, or mood variability. However, exploratory analyses revealed that baseline anxiety significantly moderated the effects of feedback. Individuals with higher baseline anxiety showed significantly greater reductions in anxiety, depressive symptoms, and general distress, with significantly larger effects under sham feedback than real feedback. Baseline general distress also significantly moderated changes in depressive symptoms across conditions. Symptom improvements were not accompanied by significant increases in interoceptive accuracy, confidence, or awareness. These findings provide the first causal, in-the-wild test of interoceptive amplification on mental health. Our results suggest that it may be helpful for anxiety but appears to work by shifting the interpretation of interoceptive information rather than improving interoceptive accuracy, as initially hypothesized.",
+      "date": "2026-12-17T04:39:35.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27892v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27892v1",
+      "arxivId": "2612.27892v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Haptics",
+        "Health",
+        "Wearable",
+        "Emotion"
+      ]
+    },
+    {
+      "id": "2612.27835v1",
+      "title": "Human-LLM Co-Optimization of Graph-Structured Prompts for Generative Design",
+      "authors": [
+        "Jingjing Qiu",
+        "Yi-Chi Liao",
+        "Christian Holz"
+      ],
+      "abstract": "Prompts are the primary interface to steer generative models, yet crafting effective ones is difficult, especially for complex tasks like webpage design or creative writing that involve multiple interdependent components. Structured prompts decompose such tasks into modular sub-prompts, offering finer control and higher interpretability. Among different structures, Graph-of-Thoughts (GoT) represents prompts as graphs of interconnected sub-goals, but creating and refining GoTs is labor-intensive and poorly supported by automation. We introduce CoGraph, a human-LLM co-optimization framework for evolving GoT prompts. CoGraph combines human edits with LLM-driven variation in an evolutionary process, enabling the generated outcomes to progressively align with the implicit goals. Implemented as an interactive canvas, CoGraph supports iterative co-creation across diverse generative tasks. A user study on webpage generation shows that CoGraph helps participants reach satisfactory outcomes in fewer iterations and better supports them in exploring alternatives and expressing their design intent compared to manual prompting and preference-based optimization. We further show the applicability of CoGraph to broader image and video generation.",
+      "date": "2026-12-17T03:38:22.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27835v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27835v1",
+      "arxivId": "2612.27835v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "2612.27821v1",
+      "title": "A Dataset Catalog for Scientific Visualization",
+      "authors": [
+        "Huyen N. Nguyen",
+        "Pascal Grosset",
+        "Li-Ta Lo",
+        "Roxana Bujack"
+      ],
+      "abstract": "Scientific visualization (SciVis) relies on scientific data. Finding suitable datasets, however, is challenging because they are distributed across institutions and servers. To address this challenge, we developed a centralized catalog that contains references to scientific datasets to support their discovery and reuse. The current prototype contains 103 entries from seven collections, with descriptions, source links, and information about data formats, scope, and estimated download sizes. We developed this prototype as both a working resource and a basis for gathering feedback from the SciVis community. This paper describes the motivation, current functionality, and next steps toward a sustainable, community-driven catalog. We plan and look forward to involving community members in refining and extending the catalog into a shared, community-driven resource that will better serve researchers, practitioners, educators, and students.",
+      "date": "2026-12-17T03:17:50.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27821v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27821v1",
+      "arxivId": "2612.27821v1",
+      "categories": [
+        "cs.GR",
+        "cs.DL",
+        "cs.HC"
+      ],
+      "tags": [
+        "Visualization",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.27764v1",
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "authors": [
+        "Farnaz Sadat Mirnezami",
+        "Heidar Davoudi",
+        "Ali Neshati"
+      ],
+      "abstract": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal causal structure, ranks candidate upstream explanations, verifies the resulting pathways against medical evidence, and generates evidence-grounded health narratives. We evaluate the framework on longitudinal smartwatch data by assessing the performance of its individual components, comparing approaches for retrieving medical evidence, and evaluating the generated health narratives through automated assessment and physician evaluation.",
+      "date": "2026-12-17T02:17:09.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27764v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27764v1",
+      "arxivId": "2612.27764v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "tags": [
+        "Health",
+        "Wearable"
+      ]
+    },
+    {
+      "id": "2612.27644v1",
+      "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach",
+      "authors": [
+        "Victor M. Zavala",
+        "Angan Mukherjee",
+        "Joseph C. Flory"
+      ],
+      "abstract": "We present a perspective on what digital twins are and how they can serve chemical engineering research, education, and outreach. We view a digital twin as a virtual replica of a physical system that provides an immersive experience of its behavior, as a flight simulator does for an aircraft, and that can be used offline or connected to online data. We outline the key interconnected elements of a digital twin: data, physics, decisions, visualization, and inference. We argue that visualization is a central element of a digital twin that enables a realistic, interactive, 3D rendering of the system that is driven by a physical model and by data; inference is also a key element, as this extends visualization to variables that cannot be observed (e.g., internal states). Because a twin integrates these elements in a single object that can be examined at several scales (e.g., from molecular to equipment and to process scales), it also fosters systems thinking and multi-scale thinking. We emphasize that the creation of digital twins has been greatly facilitated by the emergence of large language models, which make it easier to generate, orchestrate, and validate visual renderings, physical models, algorithms, and interfaces that a twin requires. This allows practitioners and students to build twins, but we highlight that verification via engineering judgment and data is key to enable realism and consistency. We also highlight the synergy between digital twins and video games, in order to emphasize how twins are powerful tools that enable education and outreach. We describe the concept, philosophy, and workflow that we used to design a collection of twins with a state-of-the-art language model that connect different chemical engineering concepts and that target different uses and audiences.",
+      "date": "2026-12-16T23:22:13.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27644v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27644v1",
+      "arxivId": "2612.27644v1",
+      "categories": [
+        "eess.SY",
+        "cs.CY",
+        "cs.ET",
+        "cs.HC",
+        "cs.SY"
+      ],
+      "tags": [
+        "LLM",
+        "Visualization",
+        "Gaming",
+        "Education"
+      ]
+    },
+    {
+      "id": "2612.27601v1",
+      "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+      "authors": [
+        "Zeinabsadat Saghi",
+        "Sanidhya Sanidhya",
+        "Haocong Jiang",
+        "Souti Chattopadhyay"
+      ],
+      "abstract": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers' decisions. We present ATHENA, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. ATHENA represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving writers time to resolve them. In an exploratory study, 14 participants drafting research proposals used nudges to revisit earlier ideas and examine decisions. Participants read 72% of 265 nudges and acted on 73% of these; 92 of 140 acted-on nudges were associated with an observable revision in reasoning. Responses varied by gap type and writing stage; some reconsideration left drafts unchanged. The findings suggest that comparing writers' expressed thoughts with their activity can reveal opportunities for reflection that draft-based feedback may miss.",
+      "date": "2026-12-16T22:26:29.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27601v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27601v1",
+      "arxivId": "2612.27601v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.27567v1",
+      "title": "Embedding Human Spatial Experience in Architectural Design Tools: An HCI Bridging Lens across Cognitive Science, Neuroscience, AI and Design",
+      "authors": [
+        "Esen K. Tütüncü",
+        "Yang Chen Lin",
+        "Lara Gregorians",
+        "Nayeon Kim",
+        "Yuqin Zhong",
+        "Bon Adriel Aseniero",
+        "Dagmara Szkurlat",
+        "Kean Walmsley",
+        "Panos Mavros"
+      ],
+      "abstract": "Architectural design shapes human spatial experience: how people perceive, navigate, feel, and act in built environments. Yet design tools, including increasingly capable AI systems, mostly evaluate geometry and physical performance rather than human experience. Relevant knowledge exists across cognitive science, neuroscience, environmental psychology, design computing, architectural practice, and HCI, but these communities differ in how they define experience, produce evidence, and translate it into design decisions. This workshop brings them together, using HCI as a bridging lens: its focus on people, interaction, and situated decisions can connect experiential evidence with design needs and tool interactions. Participants will identify concrete design questions at these intersections, explore how experience-informed tools and workflows can help designers and occupants voice concerns, interpret evidence, and compare alternatives, and build a shared research agenda. Outcomes include a research roadmap, collaboration pathways, and a shared vocabulary across communities.",
+      "date": "2026-12-16T21:52:40.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27567v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27567v1",
+      "arxivId": "2612.27567v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Voice",
+        "Collaboration",
+        "Design Tools"
+      ]
+    },
+    {
+      "id": "2612.27497v1",
+      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+      "authors": [
+        "Franka Anyama Undie",
+        "Victor Agorye Undie",
+        "Akomaye Jeremiah Ikwen",
+        "Michelle Uke Eraye"
+      ],
+      "abstract": "Reducing wearable signals to summary statistics raises two questions: how well do the resulting classifiers generalize to unseen participants, and which sensor groups contribute to recognition? We evaluated X-MECH using 26 mean and standard-deviation descriptors derived from 13 PAMAP2 wearable channels over 200-record activity-aligned windows. Eight-subject leave-one-subject-out evaluation included 9,627 windows representing 12 activities. Under a harmonized evaluation policy, a 500-tree Random Forest achieved 82.81% $\\pm$ 5.38% participant-average accuracy and 80.32% $\\pm$ 7.48% macro-F1, compared with 78.86% $\\pm$ 9.77% accuracy and 76.06% $\\pm$ 11.96% macro-F1 for a fixed-parameter radial-basis SVM; the paired accuracy difference was not significant (Wilcoxon p = 0.5469). A controlled 500-tree feature ablation showed 84.30% mean accuracy with 18 acceleration descriptors and 84.59% with 20 acceleration-plus-heart-rate descriptors, versus 82.81% with all 26 descriptors; neither improvement was statistically significant (p = 0.8438 for each). Exploratory grouped permutation analyses identified substantial reliance on acceleration channels, but feature dependence varied by participant. The 26-value representation contains 99.0% fewer numerical elements than a 2,600-value reference window, without measured transmission or energy savings. Because original window formation used activity annotations and noncausal interpolation, these findings concern retrospective participant-held-out recognition, not autonomous streaming or clinical deployment.",
+      "date": "2026-12-16T20:19:07.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27497v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27497v1",
+      "arxivId": "2612.27497v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "tags": [
+        "Health",
+        "Wearable"
+      ]
+    },
+    {
+      "id": "2612.27451v1",
+      "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
+      "authors": [
+        "Aritra Dasgupta",
+        "Naga Datha Saikiran Battula"
+      ],
+      "abstract": "Visual analytics began with a cognitive ambition rather than a graphical one: it was defined as the science of analytical reasoning carried out through a principled combination of interactivity and visual representations of data. That ambition needs to be reoriented in the modern AI era. The goal of this paper is to recalibrate what analytical reasoning looks like in human-AI collaboration, because that recalibration is what tells us how to evaluate and design these systems: a chart, a caption, or an interaction log can look thoroughly reasoned while a person did little more than approve what a model produced, and the visible trace gives no sign of the difference. What it cannot show is who actually paid the cost of the reasoning. Instead of judging critical thinking by the coherence of the final artifact, we judge it by how the cost of reasoning is borne, passed on, or lost at each handoff. The handoffs are not chosen ad hoc; they are the encode-decode transitions, where intent becomes encoding, encoding becomes artifact, and artifact becomes interpretation. As it crosses a handoff, a reasoning element can sit in one of four states: transmitted, when the human bore the cost and the trace says so; offloaded, when the model bore it in the open; misattributed, when the model bore it, but the trace credits the human; and evaporated, when no one bore it, yet the artifact carries it anyway. Three of these four states can leave behind the same visible trace, so an evaluator who reads only the finished output cannot tell the reasoning an analyst genuinely did from the convincing appearance of reasoning that no one did. Asking the analyst does not rescue the judgment either: whoever is best placed to report on a handoff usually took part in it. In high-consequence settings, tracking who paid at each handoff is what turns a trace into a diagnosis of collaboration gone wrong.",
+      "date": "2026-12-16T19:30:45.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27451v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27451v1",
+      "arxivId": "2612.27451v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "tags": [
+        "Collaboration"
+      ]
+    },
+    {
       "id": "2612.27208v1",
       "title": "Explorative AD: Toward Conversational Audio Description for a $360^{\\circ}$ VR Musical Experience with Blind and Low-Vision Viewers",
       "authors": [
@@ -1900,6 +1877,29 @@
         "cs.GR"
       ],
       "tags": []
+    },
+    {
+      "id": "2612.27304v1",
+      "title": "PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture",
+      "authors": [
+        "Stella Salta",
+        "Miltiadis Katsaros"
+      ],
+      "abstract": "This paper introduces PromptMorph, an exploratory workflow designed to automate the generation of 3D parametric models in architecture using Large Language Models (LLMs) like chat-GPT, Python and Grasshopper. It bridges natural language and image inputs with computational design, enabling architects and designers to create editable parametric models via Python, without requiring extensive coding expertise. Central to this approach is a novel image-based prompt engineering method, specifically developed for design disciplines, which translates conceptual and visual information into Python-generated parametric geometries. As an exploratory, design-based methodology, this research serves as a proof of concept, demonstrating that LLMs can effectively translate text or image prompts into 3D parametric models. The workflow investigates the feasibility of integrating these tools, addressing challenges such as debugging and iterative refinement to ensure outputs align with complex design intent while remaining adaptable and editable. However, it also highlights the need for unified integration within design platforms and further advancement in methodologies to streamline and enhance its application. The framework demonstrates significant potential to enhance iterative design processes by producing accurate and adaptable geometries, reducing manual scripting effort and enabling faster exploration of design alternatives. It supports precise modeling outputs, valuable for later design phases, establishing a foundation for advancing LLM-assisted computational design.",
+      "date": "2026-12-16T14:51:57.000Z",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.27304v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.27304v1",
+      "arxivId": "2612.27304v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "tags": [
+        "LLM",
+        "GPT"
+      ]
     },
     {
       "id": "2612.26618v1",
@@ -4509,281 +4509,6 @@
       "tags": [
         "Education"
       ]
-    },
-    {
-      "id": "2612.20856v1",
-      "title": "LLM Agents for Clinical Communication Training: Voice-Based Patient Simulation and OSCE-Style Assessment",
-      "authors": [
-        "Jiawei Xu",
-        "Xu Yang",
-        "Chiawei Lu",
-        "Shraddha Patil",
-        "Haoyang Wang",
-        "Reyhaneh Hosseinpourkhoshkbari",
-        "Jinrui Fang",
-        "Jiawei Zhou",
-        "Sonal Admane",
-        "Ying Ding"
-      ],
-      "abstract": "Difficult clinical conversations require clinicians to attend to patients' emotions, personal circumstances, and concerns while explaining medical information. Clinical communication training has traditionally used human standardized patients to rehearse these encounters. Advances in generative artificial intelligence now enable natural-sounding, real-time voice interaction, creating opportunities for more accessible patient simulation. In this work, we develop a platform for clinical communication training with three large language model (LLM)-based agent roles: a configurable patient simulation agent for voice encounters, an Objective Structured Clinical Examination (OSCE) assessment agent, and a feedback coaching agent. Each patient simulation agent's prompt defines the patient's background, knowledge boundaries, disclosure rules, and emotional responses while preserving the patient role. We illustrate the platform through a course in patient-centered goals-of-care communication. The trainee reviews a patient scenario and explains difficult news, such as computed tomography results showing cancer progression, to the simulated patient in a voice encounter. The OSCE assessment agent scores the full transcript against an expert-designed OSCE-style rubric. A separate feedback coaching agent uses the transcript, rubric, and scorecard to identify strengths, opportunities for improvement, and suggested next steps. A pilot evaluated six scripted voice encounters across two simulated patients and three intended communication levels. Expert review found generally high patient fidelity while identifying disclosure and emotional-response issues, and automated OSCE scores followed the intended ordering within both cases. These preliminary findings support further evaluation of scoring accuracy and the educational value of feedback.",
-      "date": "2026-12-13T15:11:25.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20856v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20856v1",
-      "arxivId": "2612.20856v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM",
-        "Accessibility",
-        "Voice",
-        "Education",
-        "Health",
-        "Emotion"
-      ]
-    },
-    {
-      "id": "2612.20786v1",
-      "title": "Whatever We Are: Queering Human-AI Relationships",
-      "authors": [
-        "Mingjie Bao"
-      ],
-      "abstract": "What are we? A person using conversational AI may never have to answer this question: the product can assign the AI a role before the two have even spoken. Drawing on relationship anarchy and queer theories of orientation and futurity, I examine how software gives effect to expectations about what people and AI are to one another and what their relationships ought to become. These expectations can arise from past conversations as well as from the purposes for which a system is designed. Through the lens of queer joy, I consider what people already find to do with AI without necessarily having a particular relationship or its future in mind. This paper questions whether designing the technologies through which people relate needs to entail designing their relationships, and considers what this means for the evaluation of conversational AI and the purposes of HCI research.",
-      "date": "2026-12-13T14:02:43.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20786v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20786v1",
-      "arxivId": "2612.20786v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2612.20691v1",
-      "title": "Purpose-Aware Product Ranking via LLM-Annotated Aspect Ratings: A User-Centric Evaluation",
-      "authors": [
-        "Kunal Kunal",
-        "Norbert Fuhr",
-        "Andrea Papenmeier"
-      ],
-      "abstract": "E-commerce product ranking systems traditionally rely on aggregate star ratings, which fail to capture the diverse needs of users with different usage contexts. In this paper, we present AspectRank, a framework that enriches product ranking with purpose-aware ratings derived from large language model (LLM) annotations of user reviews. We collect a dataset of 50,949 reviews covering 4,834 products from major e-commerce platforms. Using an LLM, we automatically annotate each review with one of six user-purpose categories -- Student, Gaming, Professional, Creative, Travel, and Personal -- validated against 1,500 manual annotations from two independent annotators (inter-rater Cohen's kappa = 0.55; LLM-human agreement = 64.7%, kappa = 0.58). We then compute purpose-aware ratings per product by aggregating review-level purpose signals via a weighted scoring formula that accounts for review count, purpose-specific rating, and overall product rating. To evaluate the practical utility of AspectRank, we conduct a user study (N=50) via Prolific, presenting 20 interleaved laptops ranked either by a Bayesian average baseline (10 laptops) or by our purpose-aware ranking (10 laptops). Our ranking yields a statistically significant improvement in nDCG@10 in the Student purpose condition (N=32, delta=+0.058, W=57.0, p<0.001, d=0.97, large effect) and in the Professional condition (N=18, delta=+0.044, p<0.001, d=1.34). These results demonstrate that purpose-aware ratings can be a relevant signal for product rankings, leveraging important but often not utilized additional information from customer reviews.",
-      "date": "2026-12-13T11:57:54.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20691v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20691v1",
-      "arxivId": "2612.20691v1",
-      "categories": [
-        "cs.IR",
-        "cs.HC"
-      ],
-      "tags": [
-        "LLM",
-        "Gaming"
-      ]
-    },
-    {
-      "id": "2612.20604v1",
-      "title": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
-      "authors": [
-        "Shajnin Haque Aishy",
-        "Sajjad Ullah",
-        "Ajwad Anwar",
-        "Jannatun Noor"
-      ],
-      "abstract": "Generative AI (GenAI) is increasingly used by computing students for academic support, raising concerns about independent problem-solving, peer learning, and institutional practices. This study examines how undergraduate computing students in Bangladesh integrate GenAI into their learning and how help-seeking patterns and academic conditions shape its use. We employed a sequential explanatory mixed-methods design, combining a survey across 11 public and private universities with follow-up interviews. Students who turned to GenAI as their first step on assignments reported lower confidence in working independently, greater perceived skill weakening, and more minimal-change copying than those who attempted tasks independently first. Interviews further revealed a shift from conceptual assistance during less demanding periods to shortcut-oriented use under clustered deadlines. Students also described changes in peer learning and mentoring, while unclear course policies and output-focused assessment shaped their use of GenAI. Although students valued GenAI as an accessible learning resource, they expressed support for more structured pedagogical integration. Drawing on these findings, we propose a conceptual, low-cost framework that aligns AI availability with learning and assessment contexts to support independent reasoning while retaining the educational benefits of GenAI.",
-      "date": "2026-12-13T09:59:08.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20604v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20604v1",
-      "arxivId": "2612.20604v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Accessibility",
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.20534v1",
-      "title": "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
-      "authors": [
-        "Yu-Hsiang Chen",
-        "Xing-You Chen",
-        "Hsing-Yuan Wang",
-        "Ting-Hao Chiu",
-        "Robin Fischer",
-        "Li-Chen Fu"
-      ],
-      "abstract": "Augmented Reality (AR) meetings enable immersive collaboration but impose high cognitive load because speech, visual context, and 3D spatial interactions aretransientanddifficulttoreview.Thisworkinvestigateswhetherreal- time summarization combined with spatial playback can improve understanding in synchronous AR collaboration. We propose ARM-RSPA, an AR meeting system that integrates Whisper, CLIP, LLaVA-Next, retrieval-augmented gener- ation, and an application-specific multi-agent orchestration pipeline. The system synchronizes user-specific views, records interaction events, retrieves relevant meeting segments from user queries, and reconstructs 3D object manipula- tions for contextual playback. A controlled user study (N=11) compared ARM-RSPA with traditional video meetings and AR-only meetings. ARM-RSPA significantly improved information recall (p <0.05) and usability while reducing cognitive load measured through the NASA Task Load Index (NASA-TLX). The results show that integrating multimodal summarization with spatial playback can mitigate the split-attention effect in AR meetings and provide an effective external memory mechanism for reviewing collaborative 3D interactions.",
-      "date": "2026-12-13T08:26:51.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20534v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20534v1",
-      "arxivId": "2612.20534v1",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "tags": [
-        "AR",
-        "Usability",
-        "Collaboration"
-      ]
-    },
-    {
-      "id": "2612.20512v1",
-      "title": "AI Reliance and Critical Thinking: A Taxonomy of Definitions and Measures",
-      "authors": [
-        "Sahar Babaei",
-        "Saeed Nosratabadi",
-        "Parisa Omidmand"
-      ],
-      "abstract": "Relying on generative artificial intelligence (AI) may weaken critical thinking, but studies name, define and measure reliance differently. This systematic review compares these approaches and maps which links between the two have been tested. Searches with no start date, up to August 2026, yielded 69 empirical studies. AI dependence and AI reliance were the most common terms. More than half of the studies gave no definition, and the same terms were defined either as excessive or harmful use or as a neutral extent of reliance. Most studies used self-report; only 15 of 43 questionnaire studies reported their items. The link from AI reliance to critical thinking was tested often but almost always cross-sectionally, while its reverse direction, change over time and proposed explanations were rarely or never tested. The review offers a taxonomy of terms, definitions and measures, an item-level questionnaire inventory and a map of tested and assumed links.",
-      "date": "2026-12-13T07:38:09.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20512v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20512v1",
-      "arxivId": "2612.20512v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2612.20442v1",
-      "title": "Arc-Length Neural Swipe and Tap Decoding Across Alphabetic and Brahmic Keyboards",
-      "authors": [
-        "Mike Sun"
-      ],
-      "abstract": "Neural swipe decoders trained on time-resampled touch streams perform well when touch callbacks arrive evenly, yet mobile event delivery can stall during host-app UI work, bunching samples together. Scaling a single keyboard binary across dozens of scripts also strains compact 1-byte tries once Indic abugidas exceed 64 non-ASCII symbols. We describe a zero-copy mmap C++ keyboard engine supporting tap and swipe input across 91 alphabetic and abugida languages (96 language packs, 180 layouts) within 320 KiB of dirty heap. Building on FUTO Swipe's 2D cosine-basis CTC spatial head, we discard touch timestamps and parameterize trajectories by equispaced arc-length differential geometry in a 1.49 MiB FP16 convolutional encoder. In matched-capacity comparisons, temporal resampling retains a 1.25 percentage-point advantage on low-jitter traces with language context, but an injected 80 ms UI stall lowers its Top-1 accuracy by 1.73 percentage points (3.23 percentage points context-free), whereas arc-length features remain unchanged and reach 93.03% Top-1 across 46,204 public English test swipes. Separately, reclaiming 90 UTF-8-disjoint byte codes under a 96-symbol per-pack ceiling preserves 1-byte trie transitions across all packs. On retargeted swipe trajectories for a 48-key Hindi Devanagari layout, the shared encoder achieves 96.01% in-vocabulary Top-3 recall without language-specific retraining.",
-      "date": "2026-12-13T05:19:43.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20442v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20442v1",
-      "arxivId": "2612.20442v1",
-      "categories": [
-        "cs.CL",
-        "cs.HC"
-      ],
-      "tags": [
-        "Mobile"
-      ]
-    },
-    {
-      "id": "2612.20390v1",
-      "title": "How Does It Know Me? Interpreting and Negotiating Longitudinal Personalization",
-      "authors": [
-        "Zhigang Ni",
-        "Season Ji",
-        "Weinan Shi",
-        "Chun Yu"
-      ],
-      "abstract": "Longitudinal assistants accumulate context and representations of their users, yet people may struggle to understand why an expected result does not appear or how to reshape an interpretation. We examine these experiences through a twelve-day deployment of Octopus, which uses everyday recordings and goals elicited through profile-building dialogue to generate short personalized suggestion cards. Twelve exit interviews and targeted record checks show three difficulties. Participants struggled to explain absent results and decide what to try next. They recognized concerns in representations while contesting scope, emphasis, or rationale. In one retained case, accepting a card changed a profile priority without specifying what was endorsed. Participants also found value in recording review and dialogue before a card appeared. We argue that longitudinal personalization becomes an interaction object in its own right: people negotiate how the system interprets them and how it interprets their responses.",
-      "date": "2026-12-13T03:38:04.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20390v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20390v1",
-      "arxivId": "2612.20390v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": []
-    },
-    {
-      "id": "2612.20216v1",
-      "title": "PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data",
-      "authors": [
-        "Calvin Joyce",
-        "Vela Benedicto",
-        "Jake Honma",
-        "Thejo Tattala",
-        "Florian Richter",
-        "Tania Morimoto",
-        "Ananya Rao",
-        "Michael Yip"
-      ],
-      "abstract": "Robot foundation models can be fine-tuned on teleoperated demonstrations, and a demonstration records whatever force the operator applied. Most teleoperation inter- faces return no force, so operators apply more force than the task needs. This extra force can break a fragile object, and even when it does not break, the extra force ends up in the training data. When two hands hold one object, what matters is the internal force between the hands, since too little lets the object slip and too much crushes it. Feedback of grip force or vibration at each hand cannot render this force between the hands, and existing interfaces that render each hand's full force vector are grounded to a table or worn on the body. PHABS (Portable Haptic Assisted Bimanual System) is a 1.94 kg handheld device that renders the grip force at each hand and the internal force between the hands. It is self-grounded, with each hand pushing against the other. In a study with ten operators and a simulated bimanual follower, feedback of the internal force lowered its median on a crushable vase from 5.81 to 3.02 N, and feedback of the grip force cut grip crushes of a fragile egg from 33% to 6% of trials. With its feedback, the recorded demonstrations held fragile objects with less force.",
-      "date": "2026-12-12T20:06:28.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20216v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20216v1",
-      "arxivId": "2612.20216v1",
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "tags": [
-        "Haptics",
-        "Robotics"
-      ]
-    },
-    {
-      "id": "2612.20213v1",
-      "title": "Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines",
-      "authors": [
-        "Eduardo Baena",
-        "Gabriela Torres",
-        "Angelica Chíncaro"
-      ],
-      "abstract": "When AI is used to automate a workflow, the standard approach to human oversight is to have a human reviewer checking the system's outputs. This approach has well-documented limitations: reviewers develop automation bias, vigilance declines within minutes, and the skills needed to detect errors degrade over time. The operating environment is also non-stationary: distributions shift, regulations update, and new failure modes emerge. Most research on human-AI collaboration focuses on improving the review interaction itself, through better explanations or calibration aids, without questioning where in the pipeline humans should be placed. We call this placement variable leverage: the number of downstream decisions materially changed by a single human action. Our framework defines four tiers of human involvement organized by leverage, from individual output review to strategic constraint specification, and introduces the Sustainable Intervention Point Score (SIPS) to compare configurations across quality, cognitive load, skill preservation, learning signal, and human error amplification. Because the best configuration depends on the specific system and changes as it evolves, the framework is designed for repeated empirical evaluation. We illustrate with credit risk assessment and AI-assisted content management.",
-      "date": "2026-12-12T19:59:20.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20213v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20213v1",
-      "arxivId": "2612.20213v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Collaboration",
-        "Education"
-      ]
-    },
-    {
-      "id": "2612.20210v1",
-      "title": "Where Does AI Fit? Integrating Generative AI into Academic Work",
-      "authors": [
-        "Ziyang Xu"
-      ],
-      "abstract": "Generative AI (GAI) is becoming embedded in academic work, supporting information seeking, writing, coding, and teaching. Recent studies document growing GAI use in research, but less is known about how people fit these tools into existing academic practices and decide when to rely on them. This study draws on semi-structured interviews with 17 faculty members, graduate students, academic staff, and librarians across disciplines. Participants used GAI alongside scholarly databases, search engines, reference-management tools, and other people. They checked sources and assessed task fit, although time constraints and gaps in expertise limited verification. They restricted AI involvement when it offered limited value, required substantial correction, or conflicted with their judgement, writing voice, or responsibility for the work. The findings show how participants position AI within existing information practices, assess its outputs, and set boundaries around its use. The paper concludes with design implications for academic AI tools.",
-      "date": "2026-12-12T19:54:52.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20210v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20210v1",
-      "arxivId": "2612.20210v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "tags": [
-        "Voice"
-      ]
-    },
-    {
-      "id": "2612.20103v1",
-      "title": "An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark",
-      "authors": [
-        "Dingkun Liu",
-        "Zhu Chen",
-        "Zelong Yu",
-        "Yuheng Chen",
-        "Qifeng Li",
-        "Yaozhi Wen",
-        "Dongrui Wu"
-      ],
-      "abstract": "The Universal Brain Model (UBM) was pretrained on brain recordings from five modalities. Its utility for electroencephalography (EEG) decoding depends on how well its representations transfer across acquisition systems, task paradigms, and calibration protocols. To our knowledge, this is the first independent systematic evaluation of UBM-Base for EEG decoding. Using EEG-FM-Compass, we evaluated the publicly released checkpoint on 13 datasets spanning nine paradigms. We compared full fine-tuning and linear probing for UBM-Base and REVE-Base on identical partitions and retained the published scores for 20 other methods. We ranked models by their better score in each setting when both strategies were available. Among 14 EEG foundation models, UBM-Base achieved the best mean rank in both cross-subject (2.92) and within-subject few-shot evaluation (3.00). Among all 22 methods, UBM-Base ranked first overall (mean rank 5.88), first in cross-subject evaluation, and third in few-shot evaluation. For UBM-Base, full fine-tuning outperformed linear probing in 19 of 25 settings. On six classification datasets, we compared the frozen pretrained UBM-Base encoder with a frozen, randomly initialized encoder of the same architecture. Pretraining improved linear probing in all 12 comparisons, with a median gain of 10.36 percentage points in balanced accuracy. The advantage of UBM-Base over specialist decoders depended on the calibration protocol.",
-      "date": "2026-12-12T16:36:47.000Z",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.20103v1",
-      "pdfUrl": "https://arxiv.org/pdf/2612.20103v1",
-      "arxivId": "2612.20103v1",
-      "categories": [
-        "cs.LG",
-        "cs.HC"
-      ],
-      "tags": []
     }
   ]
 }
